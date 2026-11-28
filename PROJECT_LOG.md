@@ -5604,3 +5604,13 @@ Next priorities are the remaining solo movement hitch and interior prop retries,
 **Verification and preservation.** A private matched client joined the dedicated world and reached opening-camp readiness. All three camp thralls spawned in a D3D12 run without the missing shader errors recorded in build 2553. Close-up textures and some animation behavior still need playtesting. The deployment reused cooked content and transferred one changed server executable. The saved campaign matched its backup after startup. Build 2553 remains the rollback pair.
 
 **Storage and remaining work.** Retiring superseded build output recovered 57.62 GiB across the development drives while preserving saves and the active incremental cook. The outstanding work list now separates open bugs, unfinished features, implemented changes awaiting playtest, and deferred work. The existing-realm rescue camp conflict, the original woodshrew replacement, and the twelve class outfits remain open.
+
+## 2026-11-28 — Daily summary
+
+**Build 2556 release.** The Ash Road build 2556 is the default Windows client and is live on the matching private dedicated playtest server. It adds boars, bears, fox and doe placements, a furred Woodshrew, and an original Ash Hound for the shelter ambush. Large wildlife at full health survives a single player hit. Harrowford gains two exterior patrols, and enemies acquire village livestock from closer range. The fitted female Fighter travel outfit ships in this build.
+
+**Opening and save continuity.** Mara and the Peltsmith now join the camp defense. Surviving guards can move fallen attackers and their loot together. The rescue-camp repair updates the conflicting definition in existing realms so the camp can register. The incremental rollout preserved the saved campaign and retained build 2555 as the fallback. Both co-op join screens warn that some events may be unavailable when joining an existing group.
+
+**Focused checks and open playtesting.** A private matched client joined the dedicated world. The Fighter outfit remained attached through ordinary crouch input, a solo save with a deferred prop reopened, and the camp check observed both defenders land hits and a guard save a moved corpse with its loot. The route check reached the Harrowford clue and wounded survivor. The automated follow-up stopped before the ledger. The full route, Sabeth's upgrade, Briarwatch XP pacing, Woodshrew den emergence, and ordinary wildlife and shelter fights still need playtesting.
+
+**Planned quest work.** The next opening change will give fresh server characters access to the vampire quest and check saved completion for players joining an existing group. That quest behavior remains planned.
