@@ -5636,3 +5636,11 @@ Next priorities are the remaining solo movement hitch and interior prop retries,
 **Build 2565 playtest preview.** Eligible new loot can contain iron swords with increased physical damage or hide helms with increased protection. A focused check collected both item types, applied their bonuses, reopened the save, and sold and bought back the same variants. The matched client and dedicated server passed a private Journey join.
 
 **Build 2566 playtest preview.** The Ring of the Quiet Well adds six maximum mana for spellcasters, with one bonus across both ring slots. The new Wardkeeper’s Coffer in Briarwatch Depths holds an Amulet of Protection with an original ground model and inventory icon. The new cache gives returning campaigns a treasure source while preserving earlier chest contents. Focused checks passed save and trade persistence. The matched client joined the dedicated server and mounted the treasure overlay, and the server saved exactly one amulet in the coffer. Rendered item presentation and ordinary balance remain open. Builds 2562 through 2566 remain playtest previews. Build 2558 remains the default release.
+
+## 2026-11-29 — Daily summary
+
+**Playtest previews.** Builds 2567 through 2571 expand merchant weapon stock, improve spell and bow handling, and add a rare caster staff and a clue to its coffer. A focused check confirmed coffer pickup, equipment, save reopen, and exact item buyback. Each matching Windows client and dedicated server passed a private Journey join. Ordinary gameplay and visual checks remain open.
+
+**Fire effects.** Build 2573 adds flame gathering, travel and impact for fire spells, and flaming arrowheads with an ember trail and impact burst. Existing fire hits can give a surviving enemy a short visual ignition. The starter fire ring and cooking pot reuse the current flame, ember and smoke asset at different scales, which lets the preview use the current world cook. A private shot confirmed fire-arrow damage, ammunition use and ignition. The 2573 Windows client joined its matched private dedicated server, and a night capture shows both fires.
+
+**Open work.** Spell presentation in ordinary play, ignition refresh and expiry in co-op, daylight hearth appearance and weather-driven smoke remain open. Build 2573 is a preview. Build 2558 remains the default release.
