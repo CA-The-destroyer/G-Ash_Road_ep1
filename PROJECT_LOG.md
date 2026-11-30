@@ -5666,3 +5666,15 @@ Next priorities are the remaining solo movement hitch and interior prop retries,
 **Prepared woods ambush changes.** The first four arrivals in an observed solo fight spawned over 62 seconds, and other actors occupied some of the available places. A source patch is prepared to reserve room for groups of three or four within the existing actor cap. Two northeast spawn points and their walk-in routes passed native checks. The east candidates failed visibility checks. The winged male vampire source and shared Iron War Axe grip await game integration and moving-fit checks. Bandit and guard outfits and broader Hide Helm fit remain open.
 
 **Build 2588 dedicated server preview.** The matching Windows dedicated server compiled and was staged locally with the revised tunic and dropped-axe assets. The staged executable and incremental archive matched their recorded hashes. A dedicated boot, client join and deployment are still pending.
+
+## 2026-11-30 — Daily summary
+
+**Harrowford pursuit.** Unreleased encounter changes add two covered northeast approaches and let three or four attackers arrive together so the ambush can build pressure between waves. A disposable solo run admitted four attackers and recorded the wounded survivor reaching cover. A separate reload restored eight saved attackers across the new approaches. Rendered arrivals, wave-clear dialogue and dedicated-server behavior remain open.
+
+**Quest guidance and saves.** The investigation is now titled *A Trail Meant to Be Found*. A narrator caption on the Harrowford approach and a stronger journal reminder signal the survivor's urgency. Further quest handoffs let the next quest giver explain the work and put reward figures in the interface. Solo manual and quick saves now preserve the time remaining on live story deadlines when reloaded. F2 names a manual checkpoint in the Load menu. The Windows client compiled with these changes. A separate replay checkpoint in the current preview confirmed that treating the survivor starts the ambush. The caption still needs recorded audio, and the fallen survivor needs a grounded pose.
+
+**Woodshrew encounters.** Source changes target twice the opening meadow population where the terrain supports the extra placements. Fresh dens release four creatures per wave for one or two players and five for larger parties within the saved roster limit. Meadow and den creatures detect players farther away, and dens can arm from farther away with clear sight. Focused checks passed the larger waves, recovery timing and reload of an existing den with its original defeated slot. In-game placement and detection remain unverified.
+
+**Night travel.** The feature queue adds a more dangerous after-dark route and a hostile caster patrol near Harrowford. The planned first route reuses existing encounter and casting systems. It gives the caster a readable windup, leaves room for cover or interruption, and keeps nearby refuges safe.
+
+**Release status.** Build 2588 is the latest local playtest preview. Build 2558 remains the default release. The Harrowford and woodshrew source changes await packaging.
