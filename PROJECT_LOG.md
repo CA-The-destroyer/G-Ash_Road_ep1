@@ -5684,3 +5684,7 @@ Next priorities are the remaining solo movement hitch and interior prop retries,
 **Build 2591 local Windows preview.** The first Harrowford wave uses a more distinct mix of male and female vampires with two alternate falls. Quest dialogue, journal guidance, and tracked compass labels use landmarks and qualitative directions. Elin and Seren use original character profiles. The rescue camp alarm rallies defenders to the last point a guard detected the intruder. Guards investigate allied bodies they see, and players can drag encounter corpses with their loot behind cover. Recovered arrows retain the ammunition type fired. Ordinary bandits through threat level 4 take about 25% more damage to defeat than in Build 2590.
 
 **Verification and open work.** Build 2591 passed the launcher check. A disposable replay loaded both vampire variants and fall clips. Focused save checks confirmed typed arrow recovery and preserved corpse position and loot after reopening. Rendered falls, interactive dragging, the full rescue camp response, and dedicated-server verification remain open. Build 2558 remains the default release.
+
+## 2026-12-01 — Daily summary
+
+Build 2558 remains the default release. Build 2591 remains the latest local Windows playtest preview. No new preview or release was confirmed today. In-game verification of the alternate vampire falls, corpse dragging and the rescue camp response remains open, along with a matched dedicated-server playtest.
