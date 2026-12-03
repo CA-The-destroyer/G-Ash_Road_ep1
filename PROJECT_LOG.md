@@ -5688,3 +5688,13 @@ Next priorities are the remaining solo movement hitch and interior prop retries,
 ## 2026-12-01 — Daily summary
 
 Build 2558 remains the default release. Build 2591 remains the latest local Windows playtest preview. No new preview or release was confirmed today. In-game verification of the alternate vampire falls, corpse dragging and the rescue camp response remains open, along with a matched dedicated-server playtest.
+
+## 2026-12-02 — Daily summary
+
+**Build 2592 local Windows preview.** Harrowford vampires can spread fresh pursuit across nearby players whom they can see, reducing the tendency for a wave to converge on one player. The Iron War Axe uses measured grip coordinates. Fresh loot can carry saved damage rolls on Hunting Bows and armor rolls on Hide Gloves, and deeper chests can yield an Iron War Axe or Iron Mace. The rescue route gives clearer clues and feedback. Corpse dragging protects the associated loot during movement and restores the pair if saving the move fails.
+
+**Build 2593 local Windows preview.** An Ember Adept and melee Reaver use the surveyed eastern hunting circuit after dark. The visible spell aim stops at cover. Deeper dungeon loot adds weapons, special arrows, and caster tonics. Backpack comparisons show slot and weight changes. The rescue journal and warning pot report more specific outcomes, and bodies can be pulled around obstacles or spotted when the head is exposed. In a disposable night run, both patrol members spawned, the caster walked 43.6 metres, and a spell dealt 12 damage.
+
+**Build 2594 local Windows preview.** The underwater HUD shows remaining breath, sprinting responds to movement and menus, and LAN join retries retain the attempted endpoint. Camp and crypt guidance follows the current quest stage. New drops can include damaged leather salvage and crafting metals. Equipment comparisons, merchant details, storage capacity, and recipe lessons provide more information. Enemy attention and corpse handling use current target state and nearby observations.
+
+**Verification and release status.** All three previews passed the launcher check and a disposable Journey boot. The bow damage multipliers and Hide Glove appearance mapping passed focused checks. Build 2594 is the latest local preview and reuses the existing cooked content. Build 2558 remains the default release. Rendered axe fit and spell cues, daytime patrol exclusion, underwater gameplay, the changed interface, and matched dedicated-server play remain open. New context-specific Mara dialogue is caption-only.
