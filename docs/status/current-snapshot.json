@@ -1,0 +1,160 @@
+{
+  "snapshot_date": "2026-12-04",
+  "project": "The Ash Road",
+  "delivery": {
+    "local_windows_playtest": 2620,
+    "save_schema": 47,
+    "previous_cook": 2619,
+    "launcher_check_passed": true,
+    "creator_class_body_combinations_rendered": 8,
+    "full_runtime_verification": false,
+    "deployed": false
+  },
+  "campaign": {
+    "named_quest_source_estimate": 70,
+    "enabled_minor_and_personal_registry": 41,
+    "rescue_quests_within_estimate": 2,
+    "hunting_contracts_separate": 15,
+    "hunting_milestones_each": 3,
+    "estimate_excludes_disabled_authoring_library": true,
+    "availability_depends_on_story_route": true
+  },
+  "new_wardrobe_source": {
+    "outcomes": 57,
+    "shoulder_class_cuts": 12,
+    "human_rigs": 2,
+    "paired_shoulder_fits": 24,
+    "other_modules": 30,
+    "repair_fits": 3,
+    "approx_mib": 89.07,
+    "unreal_imported": false
+  },
+  "active_first_party_code": {
+    "tool": "cloc 2.10",
+    "files": 2019,
+    "lines": 198407,
+    "blank": 7496,
+    "comments": 9250,
+    "scope": "First-party source extensions in runtime, campaign C++ core, tests, tools, deploy, docs helpers and root launchers. Generated, vendor, evidence, build and prepared subtrees are excluded. Includes working source. .inc and .inl are counted as C++."
+  },
+  "storage": {
+    "units": "bytes and file entries",
+    "scope": "Logical counts, including archives, generated files and copies. Separate roots can contain the same content. Reparse points skipped. Unreal Content is a subset of the project workspace.",
+    "physical_roots": {
+      "Main project workspace": {
+        "bytes": 759188577631,
+        "files": 1488809,
+        "dirs": 1015408,
+        "markdown": 7981,
+        "skipped_reparse": 4,
+        "scan_errors": 0
+      },
+      "Unreal Content": {
+        "bytes": 54678839028,
+        "files": 46116,
+        "dirs": 18663,
+        "markdown": 0,
+        "skipped_reparse": 0,
+        "scan_errors": 0
+      },
+      "F: build directory": {
+        "bytes": 909072503584,
+        "files": 412100,
+        "dirs": 228075,
+        "markdown": 31,
+        "skipped_reparse": 0,
+        "scan_errors": 0
+      },
+      "C: build directory": {
+        "bytes": 887393799540,
+        "files": 1457149,
+        "dirs": 226017,
+        "markdown": 34,
+        "skipped_reparse": 0,
+        "scan_errors": 0
+      }
+    },
+    "largest_workspace_subdirectories": [
+      {
+        "name": "Archive",
+        "bytes": 236447246780,
+        "files": 1131993,
+        "directories": 874691,
+        "markdown": 127
+      },
+      {
+        "name": "evidence",
+        "bytes": 195901179625,
+        "files": 47523,
+        "directories": 27014,
+        "markdown": 39
+      },
+      {
+        "name": "tools",
+        "bytes": 179612134478,
+        "files": 139875,
+        "directories": 23721,
+        "markdown": 6689
+      },
+      {
+        "name": "unreal",
+        "bytes": 102912928146,
+        "files": 78205,
+        "directories": 20655,
+        "markdown": 0
+      },
+      {
+        "name": "assets",
+        "bytes": 29152690842,
+        "files": 15946,
+        "directories": 4818,
+        "markdown": 156
+      },
+      {
+        "name": "TempSource2364",
+        "bytes": 10996862782,
+        "files": 62313,
+        "directories": 62020,
+        "markdown": 0
+      },
+      {
+        "name": "build-wilderness",
+        "bytes": 1326512195,
+        "files": 2302,
+        "directories": 154,
+        "markdown": 0
+      },
+      {
+        "name": "build-loot46",
+        "bytes": 890294167,
+        "files": 972,
+        "directories": 161,
+        "markdown": 0
+      },
+      {
+        "name": "(root files)",
+        "bytes": 563257693,
+        "files": 309,
+        "directories": 0,
+        "markdown": 217
+      },
+      {
+        "name": "build-crafting",
+        "bytes": 428392984,
+        "files": 1704,
+        "directories": 68,
+        "markdown": 0
+      }
+    ],
+    "workspace_subdirectories": 1015408
+  },
+  "history": {
+    "local_source_all_reachable": 1060,
+    "local_source_head_ancestry": 612,
+    "documentation_commits_before_stats_publication": 268,
+    "shared_full_shas": 0,
+    "combined_full_shas_before_stats_publication": 1328,
+    "documentation_baseline": "b8ee844de24fdd14a653ebcdbbbf677a89a6676f"
+  },
+  "verification_boundary": "Quest count is a source inventory estimate of distinct entries. Wardrobe results are Blender rest-pose source fits. Full gameplay validation remains open."
+}

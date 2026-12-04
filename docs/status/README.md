@@ -1,5 +1,38 @@
 # Project status and scale
 
+**December 4, 2026**
+
+## Playable preview and campaign
+
+**Build 2620** is the latest local Windows playtest of The Ash Road. It carries save schema 47 and uses Build 2619’s cooked content. The launcher passed. Eight Human class and body combinations rendered in the creator, one hair choice survived a reload, and the opening watch loaded its distinct face and uniform. Full campaign replay and co-op appearance remain open.
+
+The campaign has **roughly 70 authored quest entries**, plus **15 hunting contracts** with three milestones each. The estimate includes **41 enabled registry quests**, individually wired story chapters, local accounts, hand-placed bounties and the two livestock rescues. Quest availability depends on the story route, choices and progress. The separate 64-entry disabled authoring library is outside the estimate.
+
+## Class outfit source work
+
+The latest Blender batch contains **57 source changes**. The Druid flanks and both Paladin clasps cleared targeted rest checks. There are **24 shoulder garment fits** across the twelve classes and two Human rigs, plus **30 modular garment changes** across seven classes. The new pieces have editable source and UVs. Moving fit, mixed equipment and Unreal import remain open.
+
+## Measured project scale
+
+| Metric | December 4 |
+| --- | ---: |
+| Main project workspace | 707.05 GiB · 1,488,809 files |
+| Unreal Content | 50.92 GiB · 46,116 files |
+| F: build directory | 846.64 GiB · 412,100 files |
+| C: build directory | 826.45 GiB · 1,457,149 files |
+| Active first-party code | 198,407 code lines · 2,019 files |
+| Workspace Markdown, all scopes | 7,981 files |
+| Reachable local source commits | 1,060 |
+| GitHub documentation commits at the measured baseline | 268 |
+| Combined unique source and documentation commits at that baseline | 1,328 |
+
+Workspace storage counts logical file size, including archived and generated copies. Unreal Content is included in the workspace line. The two build directories can hold copies of the same content and should be read separately. Four reparse points were skipped. The scan reported zero filesystem errors. Source size uses cloc 2.10 with the current first-party file scope and includes working changes. The local source HEAD’s 612 ancestors are included in the 1,060 commits. The history baseline predates publication of this stats refresh.
+
+[December 4 data](current-snapshot.json) · [Project log](../../PROJECT_LOG.md) · [Development history](../history/README.md)
+
+<details>
+<summary>November 4 status and measurement</summary>
+
 **4 November 2026 — Journey52 promoted; Journey51 rollback.** Modular Human class equipment is active. Complete class ensembles remain **2/24**.
 
 ![The Ash Road current measured status](project-status.png)
@@ -134,3 +167,5 @@ The main workstation uses **NVIDIA RTX4060Ti/CUDA** and **AMD Radeon/HIP** for c
 | Current release build root on C | 75.29 | 133,517 |
 
 Roots can contain copies/hardlinks of the same content and must not be summed as unique content. Current C: builds and historical F: builds are separate measured scopes. Reparse points were skipped. Fresh reports and diagrams generated after measurement are outside the scan snapshot.
+
+</details>

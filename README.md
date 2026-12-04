@@ -5,13 +5,11 @@ System design and development notes for an original cooperative RPG built with U
 <!-- project-status:start -->
 ## Project status and scale
 
-![The Ash Road measured status](docs/status/project-status.png)
+**December 4, 2026 · Build 2620 local Windows playtest.** Approximately 70 authored campaign quests plus 15 hunting contracts. The latest source batch adds 57 wardrobe changes, including the Druid and both Paladin fit repairs.
 
-**Journey52/schema47 promoted; Journey51 rollback.** Modular class equipment integration is active; complete ensembles remain2/24. Cloth routing/runtime proof passes while visible garment fit remains held.
+**707.05 GiB of logical workspace files · 1,488,809 files · 198,407 code lines across 2,019 first-party source files.** Workspace storage includes archives and generated copies.
 
-**367.47 GB · 1,271,175 files · 153,507 code-only lines / 1,797 active source files.** Fresh4November metadata/source audit; archived/generated copies included.
-
-[Full status](docs/status/README.md) · [Copy-ready summary](docs/status/teams-summary.txt) · [Data](docs/status/project-scale.json)
+[Full status](docs/status/README.md) · [December 4 data](docs/status/current-snapshot.json)
 <!-- project-status:end -->
 
 <!-- outstanding-register:start -->
