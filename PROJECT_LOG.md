@@ -5810,3 +5810,5 @@ Build 2558 remains the default release. Build 2591 remains the latest local Wind
 **Character art direction.** The Ash Road’s 1980s fantasy paperback influence now explicitly includes long, sweeping hair, fuller-busted adult women, and muscular heroes. The direction applies to heroes and villains across a varied cast, with fitted clothing and silhouettes that suit each role.
 
 **Cast-wide art direction.** The Ash Road will apply its shared 1980s fantasy style to vampires, bandits, and patrols as well as heroes and named villains. Each group will use a range of hair and physiques, with distinctive clothing, equipment, and posture.
+
+**Character art direction and cast audit.** The Ash Road will retain established medieval workwear, materials, and occupation cues alongside the stronger fantasy silhouettes. The source audit confirmed that one generic combat fallback and a creator preset share Mara’s original assembly. The camp watch has a distinct braided assignment, while several ambient routes draw from a small pool of resident faces. Broader casting and fallback replacement remain open.
