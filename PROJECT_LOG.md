@@ -5808,3 +5808,5 @@ Build 2558 remains the default release. Build 2591 remains the latest local Wind
 **Feral thrall character studies, unreleased.** The Ash Road prepared adult male and female thrall candidates with torn workwear, swept hair, flat leather boots and grounded poses. The project’s character art direction now draws on the expressive silhouettes and lighting of 1980s fantasy paperback art for heroes and villains. Both Blender exports reopened with their rig, clothing weights and UV layouts. Unreal material setup and campaign integration remain open.
 
 **Character art direction.** The Ash Road’s 1980s fantasy paperback influence now explicitly includes long, sweeping hair, fuller-busted adult women, and muscular heroes. The direction applies to heroes and villains across a varied cast, with fitted clothing and silhouettes that suit each role.
+
+**Cast-wide art direction.** The Ash Road will apply its shared 1980s fantasy style to vampires, bandits, and patrols as well as heroes and named villains. Each group will use a range of hair and physiques, with distinctive clothing, equipment, and posture.
