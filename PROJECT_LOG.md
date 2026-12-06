@@ -5806,3 +5806,5 @@ Build 2558 remains the default release. Build 2591 remains the latest local Wind
 **Thrall presentation render.** The Ash Road rendered the two Build 2634 male thrall outfits in posed woodland lighting. The image uses sampled attack and idle poses from the existing rig and shows the dark wool under firelight and moonlight. This is a Blender presentation render.
 
 **Feral thrall character studies, unreleased.** The Ash Road prepared adult male and female thrall candidates with torn workwear, swept hair, flat leather boots and grounded poses. The project’s character art direction now draws on the expressive silhouettes and lighting of 1980s fantasy paperback art for heroes and villains. Both Blender exports reopened with their rig, clothing weights and UV layouts. Unreal material setup and campaign integration remain open.
+
+**Character art direction.** The Ash Road’s 1980s fantasy paperback influence now explicitly includes long, sweeping hair, fuller-busted adult women, and muscular heroes. The direction applies to heroes and villains across a varied cast, with fitted clothing and silhouettes that suit each role.
