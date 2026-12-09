@@ -5894,3 +5894,5 @@ Build 2558 remains the default release. Build 2591 remains the latest local Wind
 **Build 2678 caster upgrade.** The Ash Road gave Sabeth's balanced quarterstaff a quiet mana recovery bonus. A disposable Wizard bought it for 46 copper, equipped it, and measured about 0.60 mana per second after equip. The same Wizard measured about 0.50 beforehand. The Windows launcher passed with 23 Playtest Saves.
 
 **Paladin source fit.** A second female fit reduced measured shirt exposure in a running pose. A paired male sleeve and armhole revision reduced the deepest visible clipping in the sampled run. Both candidates retain the approved rig, UVs and weights. Remaining clipping and native verification keep the revised fits outside the playable package.
+
+**Build 2679 title level.** The Ash Road moved the Windows title and network fallback to a separate level. A fresh disposable campaign entered the Journey and returned to the new title in the same process. A closed loopback join also returned to the neutral title without opening a local campaign. The previous map remains in the inherited base cook.
