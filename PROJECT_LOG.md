@@ -5916,3 +5916,5 @@ Build 2558 remains the default release. Build 2591 remains the latest local Wind
 **Stone Rill profiling.** A same-build comparison on AMD integrated graphics measured median frame time of 37.0 ms at Low anti-aliasing and 42.9 ms on the previous setting. A separate camp lookup experiment showed no gain and was reverted. The shipped graphics defaults remain in place.
 
 **Character animation and fit source.** An original male bandit side fall cleared the floor at four sampled Blender frames with the fitted broken armor and boots. In-game fit and the death vocal remain open. The female Paladin waist check identified a remaining gap in the body witness needed to assess a closer fit.
+
+**Unreal staging and patrol follow-up.** The Ash Road imported the male bandit side fall onto its assigned skeleton with all 342 tracks and zero measured root travel. Armor contact, combat use and vocals remain open. A separate Build 2689 road approach reached the Lanternbreakers encounter. Nearby wildlife drew combat, and the run did not establish a cast against the player.
