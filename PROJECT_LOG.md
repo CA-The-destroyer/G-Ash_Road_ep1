@@ -5890,3 +5890,7 @@ Build 2558 remains the default release. Build 2591 remains the latest local Wind
 **Build 2675 Briarwatch preparation.** The Ash Road added guard and healing guidance to the Briarwatch ledger and journal. Sabeth's weak healing potion now costs 140 copper. A disposable copy with 180 copper bought one and retained 40 copper. Separate level-one runs with the salvaged breastplate used normal weapon guard to cross the third-floor corridor and reach the Hunger Sanctum approach. The Bone Prelate clear and final report remain open on the continuous route.
 
 **Build 2676 Hunger Sanctum playtest save.** The Ash Road packaged a checkpoint before the Bone Prelate with the salvaged breastplate, Iron Sword and one purchased weak healing draught. A disposable Windows game restored it at the recorded corridor location. The Windows preview now includes 23 Playtest Saves.
+
+**Build 2678 caster upgrade.** The Ash Road gave Sabeth's balanced quarterstaff a quiet mana recovery bonus. A disposable Wizard bought it for 46 copper, equipped it, and measured about 0.60 mana per second after equip. The same Wizard measured about 0.50 beforehand. The Windows launcher passed with 23 Playtest Saves.
+
+**Paladin source fit.** A second female fit reduced measured shirt exposure in a running pose. A paired male sleeve and armhole revision reduced the deepest visible clipping in the sampled run. Both candidates retain the approved rig, UVs and weights. Remaining clipping and native verification keep the revised fits outside the playable package.
