@@ -5874,3 +5874,11 @@ Build 2558 remains the default release. Build 2591 remains the latest local Wind
 **Trading House aisle check.** A disposable Build 2666 walkthrough found walkable floor at four interior targets and identified Venn’s placement as the obstruction in the right customer aisle. The Ash Road adjusted his placement in the next source batch. The changes compiled and linked against the existing cook, and a private replay from the same save reached both right-aisle targets with Venn clear of the route. The adjustment is awaiting a playable release, and the upper street entrance still needs verification.
 
 **Build storage maintenance.** The Ash Road reclaimed 73.86 GiB across two development drives by retiring obsolete generated cook files and compressing 53 older preview executables. Launcher checks passed for the default client, Build 2666, and rollback Build 2665 during the maintenance. The active cook, pinned test builds, and saved campaigns were preserved.
+
+## 2026-12-09 — Daily summary
+
+**Windows playtests 2667–2669.** The Ash Road cleared the Trading House’s right customer aisle by moving Venn aside. A disposable playtest walked the aisle, exited to the street and reentered through the front entrance. Barrow Hammer and Blood Court Duelist now commit the direction of ordinary swings at windup. The combat rules check passed. Ordinary elite combat and the upper Trading House return still need playtest.
+
+**Briarwatch evidence and checkpoint.** Taking damage puts down the upper and lower crypt records and restores player movement. The Sluice Account closed after a ghoul hit and the Fighter retreated. A separate guardian hit closed the Tithe Register and left the unread state intact. The new Third-Floor Landing checkpoint loaded from the packaged preview. A level-one Fighter walked part of the next passage and fell to a ghoul before the Sanctum. The full earned-gear clear, final report in this run and co-op interruption case remain open. The Windows launcher passed with 22 Playtest Saves and save schema 47.
+
+**Paladin outfit fit.** A female waist-panel source revision reduced sampled shirt contact in the reference and running poses and retained the approved rig, UVs, weights and material assignments. Moving clearance still needs work on both bodies before the fits enter a playable release.
