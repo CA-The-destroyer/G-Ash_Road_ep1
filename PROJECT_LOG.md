@@ -5910,3 +5910,9 @@ Build 2558 remains the default release. Build 2591 remains the latest local Wind
 **Flintbank and Camp Iron Cut.** A disposable Windows game learned the four gem recipes by opening the pattern book and finished both rings at Flintbank's gem bench. In a separate run, six wooden-pickaxe strikes survived reload and the seventh yielded three iron ore. A disposable copy with that ore was placed at the camp forge, where the player smelted an ingot and made the rusty iron pickaxe. The uninterrupted walk between those points remains open.
 
 **Build 2688 village dog animation.** The Ash Road restricted the dog to its authored animation paths. A matched rendered launch, new campaign and return to title recorded zero failed lookups for the guessed dog animation names, compared with thirty-two in Build 2687. Dog navigation initialized in both checks.
+
+**Build 2689 authored animation banks.** The Ash Road removed 152 failed lookups in the matched rendered startup for the newly covered rigs. The current Goblin clips and each imported rig's assigned paths remain in use. The Windows launcher entered a new Journey and returned to title with 25 Playtest Saves staged.
+
+**Stone Rill profiling.** A same-build comparison on AMD integrated graphics measured median frame time of 37.0 ms at Low anti-aliasing and 42.9 ms on the previous setting. A separate camp lookup experiment showed no gain and was reverted. The shipped graphics defaults remain in place.
+
+**Character animation and fit source.** An original male bandit side fall cleared the floor at four sampled Blender frames with the fitted broken armor and boots. In-game fit and the death vocal remain open. The female Paladin waist check identified a remaining gap in the body witness needed to assess a closer fit.
