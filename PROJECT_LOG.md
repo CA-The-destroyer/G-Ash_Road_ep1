@@ -5900,3 +5900,5 @@ Build 2558 remains the default release. Build 2591 remains the latest local Wind
 **Build 2681 wooden shield.** The Ash Road made the existing recipe available to a welcomed level-one character at the camp equipment station. A disposable character used four wood and one leather and equipped the crafted shield.
 
 **Build 2682 Stone Rill frame pacing.** The Ash Road moved the Shield Champion's rig and animation loading to an asynchronous request for standalone play. The same encounter spawned during the matched Stone Rill walking capture. The longest synchronous loading scope measured 2.1 ms after the change and 41.5 ms before it. Frames above 50 ms numbered 23 after and 25 before. Other rendering costs remain open.
+
+**Build 2684 shielded Hunger Sanctum checkpoint.** The Ash Road added a 24th Playtest Save with an equipped wooden shield, salvaged breastplate, Iron Sword and weak healing draught. The packaged save restored in a disposable Windows game. A separate level-one exchange with that loadout avoided two spells, landed two sword counters and fully blocked nine ordinary swings.
