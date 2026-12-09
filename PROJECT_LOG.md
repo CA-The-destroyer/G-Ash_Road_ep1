@@ -5896,3 +5896,7 @@ Build 2558 remains the default release. Build 2591 remains the latest local Wind
 **Paladin source fit.** A second female fit reduced measured shirt exposure in a running pose. A paired male sleeve and armhole revision reduced the deepest visible clipping in the sampled run. Both candidates retain the approved rig, UVs and weights. Remaining clipping and native verification keep the revised fits outside the playable package.
 
 **Build 2679 title level.** The Ash Road moved the Windows title and network fallback to a separate level. A fresh disposable campaign entered the Journey and returned to the new title in the same process. A closed loopback join also returned to the neutral title without opening a local campaign. The previous map remains in the inherited base cook.
+
+**Build 2681 wooden shield.** The Ash Road made the existing recipe available to a welcomed level-one character at the camp equipment station. A disposable character used four wood and one leather and equipped the crafted shield.
+
+**Build 2682 Stone Rill frame pacing.** The Ash Road moved the Shield Champion's rig and animation loading to an asynchronous request for standalone play. The same encounter spawned during the matched Stone Rill walking capture. The longest synchronous loading scope measured 2.1 ms after the change and 41.5 ms before it. Frames above 50 ms numbered 23 after and 25 before. Other rendering costs remain open.
