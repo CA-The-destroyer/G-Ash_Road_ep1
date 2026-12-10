@@ -5924,3 +5924,7 @@ Build 2558 remains the default release. Build 2591 remains the latest local Wind
 **Character fit follow-up.** The compressed Unreal pose placed the settled bandit pelvis 20.7 cm below the Blender reference. The animation remains in staging while the pose and scale are corrected. The recovered Paladin torso matched all 342 bind transforms and showed at least 3.5 mm of body-to-armor clearance behind the 47 sampled running protrusions. Garment adjustment remains open.
 
 **Briarwatch stamina recovery.** A private level-one attempt avoided three spells and landed 13 strikes before the Prelate caught the Fighter during retreat. The boss had about 1,308 of 1,830 health left. The probe experiment was reverted. Combat stats and experience awards remain as shipped, and the full clear remains open.
+
+## 2026-12-10 — Daily summary
+
+**Build 2693 progression, loot, and Episode 1.** The Ash Road packaged 50 changes to campaign guidance, mining and Flintbank, equipment appearance, and trade and storage. Merchant quotes now check the saved mix of item condition before committing a purchase. Focused checks covered changed wear and purchase replay. In a rendered disposable session, a staff bought for 46 copper kept its 73.1% condition when the saved database reopened. The local Windows preview retains 25 Playtest Saves. The full Briarwatch clear, co-op verification, and wider visual checks remain open.
