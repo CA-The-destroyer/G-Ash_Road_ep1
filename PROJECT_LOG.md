@@ -5946,3 +5946,7 @@ Build 2558 remains the default release. Build 2591 remains the latest local Wind
 ## 2026-12-11 — Daily summary
 
 Build 2699 remains the latest Windows playtest for The Ash Road. No new release or verification result was recorded today. Settlement travel, co-op quest handoffs, and the full geared Briarwatch clear remain open.
+
+## 2026-12-12 — Daily summary
+
+**Build 2700 storage and campaign routes.** The Ash Road staged 100 changes for the local Windows playtest. The batch improves party quest handoffs, settlement routes, merchant and workshop guidance, and shared storage. Storage now validates the selected stack before moving it, including its quantity, condition, and ownership. Co-op requires matching builds. Briarwatch remains a hard encounter. The Windows build and launcher passed with 25 Playtest Saves. A disposable storage check with two characters verified stale selections are refused and valid transfers preserve item details. A separate headless run restored inside the Woodland Store, opened its workbench, and saved the street position after using the exit. Current-build co-op transport and a full geared Briarwatch clear remain open.
