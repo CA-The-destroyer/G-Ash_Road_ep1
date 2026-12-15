@@ -6112,3 +6112,17 @@ Build 2699 remains the latest Windows playtest for The Ash Road. No new release 
 **Windows storage cleanup.** The Ash Road recovered 37.9 GiB to make room for future builds. Compression preserved the contents of 53 older preview executables and 18 intermediate files, verified by matching hashes. Eight generated caches and 27,748 loose Build 2712 files with identical copies in the active Build 2731 cook were removed. Six differing files were retained. The packaged previews and saves were preserved. Reusing the loose Build 2712 cook would require regenerating it. No gameplay test was run.
 
 **Archive consolidation.** The Ash Road recovered another 70.9 GiB by removing 891 regenerable registry caches and compressing 43 archived client and symbol files plus 49 historical geometry records. The compressed files retained matching hashes. The Windows staging recipe now loads five shared helpers directly, removing its dependency on 124 earlier scripts. The helper bodies and paths were checked without packaging or launching a new build. Existing previews and saves were preserved.
+
+**Build 2774** The Ash Road lets players pin supplies directly at a craft station and follow intermediate steps. The forge asks for confirmation before consuming the last clean copy of an unread spell. Shop warnings and jewelry comparisons help players see what they would give up.
+
+**Build 2775** Chest guidance limits spare supplies to the selected stack. Trade previews account for what each player offers and flag a last unread tome. A disposable playtest confirmed a ring swap and its carry bonus. The new multiplayer trade guidance still needs a live exchange.
+
+**Build 2776** A workshop view lists known patterns, personal progress and upcoming upgrades in three crafts. Milestone notices use committed batches so retries cannot count twice. Progress requirements and difficulty were unchanged.
+
+**Build 2777** The field book compares a planned piece with worn gear before materials are spent. A disposable playtest showed the basic comparison and revealed that a new character with no smithing patterns saw an empty page.
+
+**Build 2778** The next upgrades now show materials and level requirements even before the first pattern is learned. A fresh Fighter saw all seven initial Smithing previews. Previewing an item does not unlock it.
+
+**Build 2779** Pickup hints show how much of a pinned shortage a nearby stack covers. New drops carry the same ownership history shown after reload. Trade advice excludes stolen copies from clean salvage requirements.
+
+These six local Windows previews passed compilation and launcher checks and retained all 44 playtest entries. The new pickup hints, live trades, milestone awards and last-copy confirmation remain unverified in play. No hosted deployment or default client change was made.
