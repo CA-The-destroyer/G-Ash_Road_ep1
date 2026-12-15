@@ -6050,3 +6050,5 @@ Build 2699 remains the latest Windows playtest for The Ash Road. No new release 
 ## 2026-12-15
 
 **Build 2744** The local Windows preview of The Ash Road makes rescue deadlines clearer, updates the witness’s whereabouts and explains when each spell can be cast again. Indoor routines and camp dialogue timing were adjusted to make conversations easier to follow. Boar and bear movement now uses measured walking and running clips. The launcher check passed with 38 playtest saves. Foot contact, mouth movement and the timing of the warnings still need review in play.
+
+**Build 2745** The Ash Road has a local Windows preview with more selective crafting, clearer player trades, camp defenders who respond to threats on sight and smoother riverbank shading. Clean ingredients take precedence and ordinary staff recipes preserve a named reward. Six village fixtures use existing alternatives. This changes placement without removing packages. The focused crafting and launcher checks passed. The shoreline and defense changes await in-game review.
