@@ -6126,3 +6126,7 @@ Build 2699 remains the latest Windows playtest for The Ash Road. No new release 
 **Build 2779** Pickup hints show how much of a pinned shortage a nearby stack covers. New drops carry the same ownership history shown after reload. Trade advice excludes stolen copies from clean salvage requirements.
 
 These six local Windows previews passed compilation and launcher checks and retained all 44 playtest entries. The new pickup hints, live trades, milestone awards and last-copy confirmation remain unverified in play. No hosted deployment or default client change was made.
+
+**Build 2780** The Ash Road now connects class rewards, road commissions, successful mining and selected dungeon finds to crafting knowledge so exploration can unlock useful upgrades without bypassing level or material costs. This local Windows preview also updates shop supplies, rare loot, spell rewards, pack and outfit fit, equipment finishes, coordinated pursuit, night patrols and gatherable stone art. Briarwatch combat difficulty was preserved.
+
+Compilation and the launcher check passed. All 44 playtest entries carried forward. A disposable Fighter save with a seeded commission record showed the learned armor pattern at zero practice, with the level and ingredient requirements intact. Natural quest completion, movement across body types, patrol balance and co-op remain unverified. The preview reuses cooked content. No default client or hosted deployment changed.
