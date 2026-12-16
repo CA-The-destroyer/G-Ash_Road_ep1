@@ -6138,3 +6138,15 @@ The forge previews costs and the item an upgrade will consume. Salvaging the las
 The Human Ranger's bowstring follows the drawing hand. Three night practice saves now start after the opening attack to keep practice uninterrupted. Night Archery includes 50 arrows each of fire, frost and lightning. Isolated checks confirmed a lightning hit, the inventory zoom toggle and the corrected cape fastening on an Elf. Shoulder fit in motion, live co-op and the new loot distribution still need gameplay review.
 
 These local Windows previews passed compilation and launcher checks and retained all 44 playtest entries. Build 2803 keeps Briarwatch difficulty unchanged. No default client or hosted server update was made.
+
+## 2026-12-16
+
+**Builds 2804 through 2810** The Ash Road released seven local Windows playtest previews. All seven passed their launcher checks and retained 44 playtest entries. The default client and hosted server remain unchanged.
+
+All eight playable ancestries now use fitted faces and clothing on the shared animation rig. The creator shows ancestry bonuses before confirmation and includes two gestures per class. Changes to collars, breastplates and shoulder layers help clothing follow different builds. The final creator check captured both body choices for each ancestry, sampled Rogue and Wizard movement and reached the ability screen. Named villagers remain outside this character pass.
+
+To limit power leveling, ordinary loot follows encounter bands, equipment keeps its level requirement when transferred and shared kill XP tapers across level gaps. Quest XP is unchanged. Deep dungeon chests can yield twelve named class garments in three ranks, requiring levels 22, 34 or 50. Four regional ward pieces and matching Ember and Rime bonuses give players reasons to revisit different locations. Briarwatch difficulty is unchanged.
+
+Each character has 72 private storage slots linked across Travellers' Camp, Harrowford and Stone Rill. All three waychests appeared in the packaged preview. An isolated two-character check confirmed separate inventories, wear after reload, duplicate withdrawal protection, level restrictions, shared kill XP and a seeded legendary drop. Live co-op, natural drop rates and a full campaign run remain unverified.
+
+The latest cook removed 88 retired character meshes and 418 dependent materials and textures while retaining all 72 tracked skeleton packages. Two old beard meshes remain packaged. Integrated graphics now use available shared memory to set the texture budget. Performance in extended play, armor fit in motion and some necklace clearance still need review.
