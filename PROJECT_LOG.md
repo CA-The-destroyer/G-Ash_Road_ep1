@@ -6130,3 +6130,11 @@ These six local Windows previews passed compilation and launcher checks and reta
 **Build 2780** The Ash Road now connects class rewards, road commissions, successful mining and selected dungeon finds to crafting knowledge so exploration can unlock useful upgrades without bypassing level or material costs. This local Windows preview also updates shop supplies, rare loot, spell rewards, pack and outfit fit, equipment finishes, coordinated pursuit, night patrols and gatherable stone art. Briarwatch combat difficulty was preserved.
 
 Compilation and the launcher check passed. All 44 playtest entries carried forward. A disposable Fighter save with a seeded commission record showed the learned armor pattern at zero practice, with the level and ingredient requirements intact. Natural quest completion, movement across body types, patrol balance and co-op remain unverified. The preview reuses cooked content. No default client or hosted deployment changed.
+
+**Builds 2783 through 2803** The Ash Road added regional supplies and more class-specific patrol rewards. New loot uses each participant's contribution to the fight to select class rewards, so opening a body first does not decide the reward pool. Each damaging bow hit has a 35% chance to return the arrow fired, including the final hit. Previously generated inventories retain their contents.
+
+The forge previews costs and the item an upgrade will consume. Salvaging the last eligible clean class garment now requires confirmation. The inventory adds a close-up view, clearer accessory comparisons and visible equipped jewelry. Woodland plants and village furnishings received replacement visuals at runtime. Removing their old package dependencies remains open.
+
+The Human Ranger's bowstring follows the drawing hand. Three night practice saves now start after the opening attack to keep practice uninterrupted. Night Archery includes 50 arrows each of fire, frost and lightning. Isolated checks confirmed a lightning hit, the inventory zoom toggle and the corrected cape fastening on an Elf. Shoulder fit in motion, live co-op and the new loot distribution still need gameplay review.
+
+These local Windows previews passed compilation and launcher checks and retained all 44 playtest entries. Build 2803 keeps Briarwatch difficulty unchanged. No default client or hosted server update was made.
