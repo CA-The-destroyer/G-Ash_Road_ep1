@@ -6168,3 +6168,9 @@ The creator check captured all eight ancestries on both body types. The fitted h
 The build and launcher passed with all 44 playtest saves available. Focused checks covered all five sets and confirmed that one Thornwatch helm stayed in the inventory after reload without reappearing on the body. An outfit check caught undyed Ranger leggings and boots. A second capture showed the corrected colors on the complete Thornwatch set.
 
 The preview reused existing cooked content while the team prioritized equipment fit. Two older beard meshes remain packaged, and the Dwarf beard still looks stiff. Briarwatch difficulty and skeletons stayed unchanged. Other set combinations, co-op and a full campaign run remain unverified. The default client and hosted server did not change.
+
+## 2026-12-17
+
+**Build 2814** The Ash Road local Windows preview reshapes ears on the animated face so the skin and inner folds continue through the tip. The team adjusted brow, cheek, nose and jaw profiles, revised horns, tusks, beards and Dragonborn head shapes, and gave the twelve classes individual clasp designs and border stitching. Existing appearance identifiers, skeletons and equipment rules remain in place.
+
+The build and launcher passed. A private character creator check showed that shorter faces sat too low in the panel. The camera now follows the eye line. Follow-up captures covered the first preset on both bodies for eight ancestries. Skin detail and scale materials still need work. Other presets, full campaign play and cooperative play remain unverified. The default client and hosted server were unchanged.
