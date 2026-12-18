@@ -6240,3 +6240,7 @@ The launcher check passed. A private run confirmed twelve creator portraits and 
 **Build 2830** The Ash Road local Windows preview gives residents, raiders and guards different brow, cheek and nose shapes and weathering on the existing fitted heads. A stable identity keeps an individual recognizable across visits. Dwarf beard cuts have finer, less reflective strands. Orc tusks and smaller teeth now meet higher along the lip.
 
 The launcher check passed. One private run confirmed twelve creator portraits and five guard assemblies. Some beard edges still look sharp close up. The other guard assignments, resident and raider profiles, facial motion, save reload and cooperative play remain unverified. The default client and hosted server were unchanged.
+
+**Build 2831** The Ash Road local Windows preview refines the cheek and sideburn transitions on six dwarf beard cuts. The face pool gained 144 profiles on existing heads, with assignments for eight residents and twelve bandit roles. Separating face selection from clothing eligibility lets more melee bandits use the fitted faces while keeping their equipment.
+
+The launcher check passed. One private run captured all six dwarf cuts and confirmed seven resident assemblies, including the new selections at the inn and trading house and on Maelin. Some beard edges still look sharp close up. The camp visit did not confirm live bandit appearances. Other resident assignments, save reload and cooperative play remain unverified. The default client and hosted server were unchanged.
