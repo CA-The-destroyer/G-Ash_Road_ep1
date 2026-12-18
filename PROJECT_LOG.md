@@ -6206,3 +6206,7 @@ The launcher and private creator checks passed. The Wizard belt and Rogue harnes
 **Build 2822** The Ash Road local Windows preview gives the Wizard and Sorcerer embroidered chest symbols their own dyes because the original dark thread lost detail against the robes. Braid bands and strands now reflect light differently. Six dwarf beard palettes separate roots, main color and highlights.
 
 The launcher and private creator checks passed. The Wizard embroidery is visible on the blue robe. Dwarf beard edges still need blending at the cheeks. Other presets, the Sorcerer outfit in motion, campaign play and cooperative play remain unverified. The default client and hosted server were unchanged.
+
+**Build 2823** The Ash Road local Windows preview changes the underlying face proportions for dwarves and gnomes so they are recognizable even when clean-shaven. Dwarves have broader jaws, heavier brows and wider noses. Gnomes have raised cheekbones, larger eyes set farther apart and shorter chins. The changes use existing facial rigs to retain saved appearance choices.
+
+The launcher check passed and the private creator captured eight views of the first presets. The female dwarf braid now clears the cheek and the stray hairs below the male gnome’s lip are gone. Beard edges still need softer blending. Other presets, headgear and facial motion in gameplay remain unverified. The default client and hosted server were unchanged.
