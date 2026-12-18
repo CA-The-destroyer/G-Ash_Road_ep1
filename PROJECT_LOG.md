@@ -6250,3 +6250,7 @@ The launcher check passed. One private run captured all six dwarf cuts and confi
 The launcher check passed. Private captures cover all six dwarf cuts. The initial approach was too close for ordinary camp activation. Approaching from farther away confirmed a live dwarf archer using the fitted head and beard. The main camp loaded an elf knife fighter, human raider and orc bruiser. A close-up confirmed the orc head and tusks on a living opponent.
 
 Some beard strands still look wiry. The orc hair shows a halo against the sky. An earlier capture logged a nonfatal particle rendering warning. Other roles, reloads and cooperative play remain unverified. Personal saves, the default client and hosted server were unchanged.
+
+**Build 2833** The Ash Road local Windows preview refines orc hair, six dwarf beard cuts and 144 existing combinations of bandit role, preset and expression. A detached ring remained above the short orc curls after adjusting the strands, so this cut now uses its fitted hair cards. Other hairstyles retain their strands.
+
+The launcher check passed. Private captures cover the six beard cuts and a live orc bruiser. The detached ring is gone in the matched camp view, though the outer curls still show a stippled edge up close. Other face combinations, reloads and cooperative play were not exhaustively checked. Personal saves, the default client and the hosted server were unchanged. Ancestry-specific camps and forts remain future work.
