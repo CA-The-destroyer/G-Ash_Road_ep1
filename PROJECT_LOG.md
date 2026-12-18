@@ -6254,3 +6254,7 @@ Some beard strands still look wiry. The orc hair shows a halo against the sky. A
 **Build 2833** The Ash Road local Windows preview refines orc hair, six dwarf beard cuts and 144 existing combinations of bandit role, preset and expression. A detached ring remained above the short orc curls after adjusting the strands, so this cut now uses its fitted hair cards. Other hairstyles retain their strands.
 
 The launcher check passed. Private captures cover the six beard cuts and a live orc bruiser. The detached ring is gone in the matched camp view, though the outer curls still show a stippled edge up close. Other face combinations, reloads and cooperative play were not exhaustively checked. Personal saves, the default client and the hosted server were unchanged. Ancestry-specific camps and forts remain future work.
+
+**Build 2834** The Ash Road local Windows preview adjusts coverage and highlights on short orc curls, reshapes the braids and bindings on six dwarf beard cuts and varies the eye area, cheeks and nostrils on existing bandit faces. The changes preserve existing encounter identities and save formats.
+
+The launcher check passed. Private captures cover the six beard cuts and a live orc bruiser. The inspection camera now frames more of the crown and allows more time for hair rendering to settle. The curls look fuller, with some grain remaining at the tips. The other face combinations, reloads and cooperative play remain unverified. Personal saves, the default client and the hosted server were unchanged.
