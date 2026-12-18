@@ -6198,3 +6198,7 @@ The launcher check passed. The character creator captured the first preset on bo
 **Build 2820** The Ash Road local Windows preview adds a shaded lining to the shoulder wrap to close a see-through gap, distinct fabric and trim treatments for all twelve classes, and new metal and horn finishes. It also refines hair roots, facial features and dwarf beard strands. Existing character selections retain their identities.
 
 The launcher and a private creator check passed. The first preset was captured on both bodies across eight ancestries. The male elf collar showed its lining, and no sampled texture request exceeded the streaming budget. The dwarf moustache still joins the cheeks abruptly. Other presets, campaign play and cooperative play remain unverified. The default client and hosted server are unchanged.
+
+**Build 2821** The Ash Road local Windows preview separates robe dyes from the belt, cords and hardware on the fitted Wizard and Sorcerer outfits. It also distinguishes the Rogue harness, lining and knee guards, and blends shorter cheek hairs into the dwarf beard. Equipment stats and character selections are unchanged.
+
+The launcher and private creator checks passed. The Wizard belt and Rogue harness are clearer in the captured views. The Wizard chest emblem remains dark, and the dwarf moustache still has a visible edge. The Sorcerer and the remaining equipment combinations are unverified. No changes were deployed to the hosted server or default client.
