@@ -6222,3 +6222,9 @@ The launcher configuration check passed and an isolated creator run captured eig
 **Build 2826** The Ash Road local Windows preview introduces 15 dedicated skeletal head meshes and 15 matching skin color maps. Both body types have a first preset for elves, dwarves, halflings, orcs, gnomes and tieflings. Three additional presets address particularly visible similarities to human faces. The new heads are sculpted from the existing scans to preserve rig and hair compatibility and keep saved selections stable.
 
 The launcher check passed. The isolated creator run confirmed seven Elf and Halfling mesh and texture pairs and captured a Human comparison. Eight other new pairs were packaged but have no runtime visual check yet. Other presets retain their earlier appearance. The hosted server and default client were unchanged.
+
+## 2026-12-18
+
+**Build 2827** The Ash Road local Windows preview adds 21 dedicated head shapes and matching color maps to reduce repeated faces. Elves, dwarves, halflings, orcs, gnomes and tieflings now have three dedicated presets per body type. All 36 use separate skin relief and shine maps. The update also adjusts hairlines, beard edges, tusk placement, eye shading and starter outfit finishes. Existing scan rigs, texture layouts and saved selections are retained.
+
+The launcher check passed. An isolated creator run confirmed mesh and texture assignments for ten presets across all six ancestries. Some tusk roots and beard edges still look abrupt. The remaining presets, full campaign and cooperative play were not checked in this build. The default client and hosted server were unchanged.
