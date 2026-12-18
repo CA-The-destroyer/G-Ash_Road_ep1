@@ -6202,3 +6202,7 @@ The launcher and a private creator check passed. The first preset was captured o
 **Build 2821** The Ash Road local Windows preview separates robe dyes from the belt, cords and hardware on the fitted Wizard and Sorcerer outfits. It also distinguishes the Rogue harness, lining and knee guards, and blends shorter cheek hairs into the dwarf beard. Equipment stats and character selections are unchanged.
 
 The launcher and private creator checks passed. The Wizard belt and Rogue harness are clearer in the captured views. The Wizard chest emblem remains dark, and the dwarf moustache still has a visible edge. The Sorcerer and the remaining equipment combinations are unverified. No changes were deployed to the hosted server or default client.
+
+**Build 2822** The Ash Road local Windows preview gives the Wizard and Sorcerer embroidered chest symbols their own dyes because the original dark thread lost detail against the robes. Braid bands and strands now reflect light differently. Six dwarf beard palettes separate roots, main color and highlights.
+
+The launcher and private creator checks passed. The Wizard embroidery is visible on the blue robe. Dwarf beard edges still need blending at the cheeks. Other presets, the Sorcerer outfit in motion, campaign play and cooperative play remain unverified. The default client and hosted server were unchanged.
