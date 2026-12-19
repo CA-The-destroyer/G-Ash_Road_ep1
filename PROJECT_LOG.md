@@ -6258,3 +6258,7 @@ The launcher check passed. Private captures cover the six beard cuts and a live 
 **Build 2834** The Ash Road local Windows preview adjusts coverage and highlights on short orc curls, reshapes the braids and bindings on six dwarf beard cuts and varies the eye area, cheeks and nostrils on existing bandit faces. The changes preserve existing encounter identities and save formats.
 
 The launcher check passed. Private captures cover the six beard cuts and a live orc bruiser. The inspection camera now frames more of the crown and allows more time for hair rendering to settle. The curls look fuller, with some grain remaining at the tips. The other face combinations, reloads and cooperative play remain unverified. Personal saves, the default client and the hosted server were unchanged.
+
+**Build 2835** The Ash Road local Windows preview adds guidance for completing five equipment collections. Comparing an intact piece now checks the proposed outfit and points to matching gear in the pack first. Otherwise it can identify a possible bearer and hunting area, or suggest a compatible chest piece. This gives players a lead without changing rewards or encounter difficulty.
+
+The client compiled and the launcher check passed. A source check matched 20 named accessories to 19 encounter sites. The comparison display, trading, reloads and cooperative play were not exercised in this preview.
