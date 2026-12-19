@@ -6262,3 +6262,23 @@ The launcher check passed. Private captures cover the six beard cuts and a live 
 **Build 2835** The Ash Road local Windows preview adds guidance for completing five equipment collections. Comparing an intact piece now checks the proposed outfit and points to matching gear in the pack first. Otherwise it can identify a possible bearer and hunting area, or suggest a compatible chest piece. This gives players a lead without changing rewards or encounter difficulty.
 
 The client compiled and the launcher check passed. A source check matched 20 named accessories to 19 encounter sites. The comparison display, trading, reloads and cooperative play were not exercised in this preview.
+
+**Build 2836** The Ash Road local Windows preview changes the way night patrols react when a traveller breaks sight. Patrol members search separate patches around their last sighting, check cover before joining a pursuit and can turn on another visible traveller. Repeated hits no longer keep delaying a fresh call for help.
+
+Every third credited first-generation patrol lead gives the party a class-based loot roll. The other qualifying leads retain their usual chance. The order of defeats determines the reward, so opening bodies in a different order cannot move it. A temporary campaign check covered four defeats, reverse looting order and reopening the third body after reload. The client compiled and the launcher check passed. Live patrol behavior remains unverified.
+
+**Build 2837** The Ash Road local Windows preview makes torchlight a tradeoff on night roads. An equipped torch makes a crouched traveller easier for night patrols to see. A warning appears beside the stealth indicator. Patrols may divide their attention between nearby visible companions, while keeping an opponent already within reach. The reward prompt also reaches a credited archer beyond the usual party radius.
+
+The client compiled and the launcher check passed. Live pursuit, the new prompts and cooperative combat still need playtesting. Both previews leave Briarwatch difficulty unchanged.
+
+**Build 2838** The Ash Road local Windows preview gives night patrols a wider hearing range for running and combat, with weather and cover still limiting detection. Flanking patrol members investigate a sound from different angles. Crouched travellers outdoors can pause mid-pass without losing their progress. Moving past a night patrol leader undetected earns 15 Sneak practice XP instead of the usual 10. Character levels and Briarwatch combat are unchanged.
+
+The client compiled and the launcher check passed. A temporary campaign confirmed practice amounts, repeat protection and behavior after reload. Patrol movement and the on-screen cues still need an in-game check.
+
+**Build 2839** The Ash Road local Windows preview changes how bandit archers and casters use a melee escort. They look for a fighter between themselves and their opponent, step toward a clear shooting lane and try the other side at an obstacle. Breaking sight cancels the old sidestep. These changes give players a way to break the formation by getting past its front line.
+
+The client compiled with checks for escort position and lane selection. The launcher check passed. Live group tactics still need playtesting. This preview includes the earlier night patrol and progression changes.
+
+**Build 2840** The Ash Road local Windows preview explains the enemy level needed for combat practice and the per-skill credit limit. The Practice screen estimates awards to the next rank, including split awards for Smite and enchanted shots and the extra credit for passing night leaders unseen. Rank notices distinguish an immediate benefit from a later one. Practice costs are unchanged.
+
+The client compiled and the launcher check passed. The updated screens and combat encounters have not been checked in live play in this preview.
