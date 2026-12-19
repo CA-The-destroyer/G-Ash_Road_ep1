@@ -6308,3 +6308,5 @@ The client compiled and the launcher check passed. The updated screens and comba
 ## 2026-12-19
 
 **Character Lab portraits** The Ash Road now has two additional female head studies each for Gnomes, Dwarves and Halflings. The aim is to make the three ancestries recognizable through the shape of the face and ears before clothing is added. The comparison gallery preserves the earlier portraits. Six editable heads and three new braid grooms reopened in the lab. The lab exported UV layouts for the shared head template, hair and ornaments. These are unreleased studies. The braid and jewelry fits are for still portraits. Animation, equipment clearance and integration into character creation remain open. No playable build changed.
+
+**Head proportions** A second pass reshaped the skull, eyes, jaw and ears of all six studies so the differences remain visible without hair or accessories. The updated gallery lets reviewers switch between the head shapes, their styled portraits and the earlier fits. The new proportions have only been assessed in still portraits.
