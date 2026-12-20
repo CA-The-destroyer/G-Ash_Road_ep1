@@ -6368,3 +6368,9 @@ The client compiled and the launcher check passed. The updated screens and comba
 **Build 2877** — The Ash Road local Windows preview shows repair materials and shortages in gear comparisons so players can judge damaged finds before taking them. The forge now also handles balanced weapons, enchanted jewelry, the Cantor’s staff, the Ring of the Quiet Well and the Amulet of Protection. A disposable check confirmed quotes across all class order equipment and the three special items. The launcher passed. Live presentation remains unverified. No hosted release was made.
 
 **Build 2878** — The Ash Road local Windows preview gives a night patrol a chance to offer a different spellbook when every credited caster in the selected class already knows the original spell. The substitute comes from road spells of equal or lower sale value. A disposable two-Wizard check confirmed that a second reader kept the original available and that studying another spell after the kill could not change the saved choice. The launcher passed. Live play and network presentation remain unverified. No hosted release was made.
+
+## 2026-12-20
+
+The Ash Road remains at Build 2878 for local Windows preview. No new gameplay release or hosted deployment was made. The original feature review now separates missing systems from existing work that still needs playtesting. It prioritizes following a hunt reward through equipment use and measuring early class progression before changing balance. Briarwatch difficulty is unchanged.
+
+Three completed prototype and art discussions were archived after their results were linked in the active queues. Retiring 43 superseded preview executables recovered about 14.57 GiB while retaining the current and previous previews and shared game content. A private Compendium draft connects character portraits, hunt rewards and equipment. The public showcase is unchanged. Matching equipped views and gameplay captures remain outstanding.
