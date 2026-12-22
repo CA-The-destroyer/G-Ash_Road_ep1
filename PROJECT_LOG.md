@@ -6420,3 +6420,11 @@ The Ash Road Windows preview 2904 is now packaged locally. It includes the cotta
 The Ash Road has an unreleased workshop dialogue correction. Elswyth previously requested plant fiber even when no lesson was available. She now distinguishes supplies already carried from unavailable lessons. The workshop can identify a required job or confirm that all patterns are known. The cost, progression rules and saved knowledge are unchanged. The lesson catalog was checked in source only.
 
 A searchable planning document for The Ash Road groups 200 gameplay proposals into 20 areas. The first 30 address the confusion around workshop lessons by following one longbow from Elswyth’s instruction through Torren’s hunt to gathering materials, crafting and equipping the bow. This is a proposed sequence for review. No additional gameplay changes were packaged.
+
+## 2026-12-22
+
+The Ash Road Windows preview 2905 is packaged locally. Early outdoor fights were ending too quickly, so low-level bandits now take 18–30% less player damage and deal 6–15% more, depending on their role. Selected low-level creatures have separate adjustments. Starter Woodshrews and Briarwatch retain their previous balance. Saved health rolls and XP values are unchanged.
+
+The preview includes clearer workshop prerequisites, longbow lesson tracking, recipe pins and waychest transfers for missing supplies. It adds gear comparisons, training guidance, veteran hunt estimates, hunter reports, a friendly tavern dice game, Harrowford field notes, rescue guidance and new bandit and wetland behavior. Hunter reports and first-win stories are session based.
+
+The client compiled and linked. The launcher check passed with 46 playtest entries using existing cooked content. Combat pacing, multiplayer behavior and presentation remain unverified in play. The wider proposal list remains partly open, including individual weapon histories, partial repairs, saved jewelry arrangements and further veteran contracts.
