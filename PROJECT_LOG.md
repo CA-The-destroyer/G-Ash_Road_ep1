@@ -6472,3 +6472,11 @@ The Ash Road build 2920 is packaged for private Windows playtesting. Because dif
 Both launcher checks passed. In a separate test, the launcher selected a signed update and rejected an altered notice. Delivery of 2920 to the second installation is pending. A game launch, save load and live co-op join remain unverified for 2920.
 
 The next proposed playtest follows a scout who discovers the ambush near Oren before the briefing. The goal is for the other player to learn what happened without losing their tracked quest and for both players to have useful equipment choices on return. This remains planned work.
+
+The Ash Road build 2921 is packaged for private Windows co-op playtesting. Both players need the same build. The second installation reached 2920 and reported the signed 2921 update ready for its next launch. Both launcher checks passed. A separate update check accepted a signed release and rejected an altered notice. A live co-op join and an existing save round trip remain unverified for 2921.
+
+Players can investigate the ambush near Oren before the briefing, share evidence and request a regroup while keeping their own tracked quests. A worn shield can be repaired or reclaimed, and a gem can go into a ward or a copper setting. Briarwatch still requires evidence of victory. Of 200 proposed changes, the source review counted 118 included, 64 partial, 14 already present and four open. These counts describe implementation coverage.
+
+A coach reportedly stalled near the bridge from Harrowford to Stone Rill. An offline review covered both coaches in both directions. The proposed terrain and steering changes bring the steepest sampled approaches from about 31 and 19 degrees to under eight degrees on each bank. The changes have yet to reach the game map. The cause of the stall and a separate report of falling through a bridge remain unresolved.
+
+A wider check of floating scenery and collision is planned. Other open reports include sparse ground cover, unfinished Harrowford exteriors, a sideways horse and floating driver hair. In a separate art trial, reed and sedge meshes retained their dimensions, texture coordinates and material assignments after import and reload. They remain outside the playable build.
