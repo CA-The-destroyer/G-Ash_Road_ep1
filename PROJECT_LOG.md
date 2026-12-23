@@ -6464,3 +6464,11 @@ Exploration can now lead the investigation. Build 2918 lets players find evidenc
 Build 2919 adds seven patrols and four optional hunts because the larger creatures were easy to miss. The road and remote objectives count in either order, with individual progress for nearby hunters. The original veteran targets and Briarwatch difficulty remain in place. The preview also adds a pulsing journal icon, a collapsible party panel and clearer sound cues for combat, healing and crafting.
 
 The latest Windows clients compiled, the local launcher passed its check-only mode and the portable patch files were verified. A direct update from 2916 was transferred and its checksum matched. Installation, a fresh campaign launch, live co-op, encounter frequency and audio balance remain unverified for 2919. Additional enemy models and animations were inventoried for future work. No new creature assets were imported.
+
+The second playtest installation has since been updated from 2916 to 2919. All three replaced files and 230 unchanged files passed verification.
+
+The Ash Road build 2920 is packaged for private Windows playtesting. Because different builds could share a network protocol, hosts now check the build number, protocol and game content identifier before admitting a character. Both players need matching releases. The portable launcher selects the newest verified update already delivered to the computer, so players can keep using the same shortcut and play offline.
+
+Both launcher checks passed. In a separate test, the launcher selected a signed update and rejected an altered notice. Delivery of 2920 to the second installation is pending. A game launch, save load and live co-op join remain unverified for 2920.
+
+The next proposed playtest follows a scout who discovers the ambush near Oren before the briefing. The goal is for the other player to learn what happened without losing their tracked quest and for both players to have useful equipment choices on return. This remains planned work.
