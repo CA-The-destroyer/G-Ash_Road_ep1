@@ -6454,3 +6454,13 @@ The Ash Road Windows playtest previews 2911 through 2916 added camp guidance, ou
 The Ash Road now has a private Windows playtest package for build 2916. A standalone launcher keeps progress separate from the development build. Test saves, authoring scripts and debug symbols are excluded. A local check using a fresh profile reached character creation and entered the campaign. The ZIP passed an integrity check. Installation on a second PC and live co-op remain unverified.
 
 A second Windows PC joined a live co-op session in The Ash Road build 2916. Both clients recorded the same equipment change. The host saw the visiting Ranger slide without a walking animation. Players also reported missing hair at the crown, a crate that resisted strikes, and passable crate and tent walls. The host could spend ability points, but the server rejected personal talent purchases before the messenger debrief because it checked shared story readiness. The rejected requests left the points available. These issues remain open. Party trading and a full co-op playthrough still need verification.
+
+## 2026-12-23
+
+The Ash Road Windows previews 2917–2919 are packaged for private co-op playtesting. Build 2917 addressed reported problems with movement, bow hair, personal talent purchases, camp collision and audio settings. It also added nearby quest announcements and shared progress notices. The fixes still need confirmation in a live session.
+
+Exploration can now lead the investigation. Build 2918 lets players find evidence before the briefing, records shared discoveries once and reports what companions learned. The rescue clock, personal conversations and party decisions still matter. Encounters include more ranged and spellcasting enemies. Repeated friendly damage can provoke retaliation. Focused campaign checks covered discovery order, rescue limits, spell costs and retaliation.
+
+Build 2919 adds seven patrols and four optional hunts because the larger creatures were easy to miss. The road and remote objectives count in either order, with individual progress for nearby hunters. The original veteran targets and Briarwatch difficulty remain in place. The preview also adds a pulsing journal icon, a collapsible party panel and clearer sound cues for combat, healing and crafting.
+
+The latest Windows clients compiled, the local launcher passed its check-only mode and the portable patch files were verified. A direct update from 2916 was transferred and its checksum matched. Installation, a fresh campaign launch, live co-op, encounter frequency and audio balance remain unverified for 2919. Additional enemy models and animations were inventoried for future work. No new creature assets were imported.
