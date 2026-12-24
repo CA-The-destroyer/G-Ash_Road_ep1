@@ -6480,3 +6480,11 @@ Players can investigate the ambush near Oren before the briefing, share evidence
 A coach reportedly stalled near the bridge from Harrowford to Stone Rill. An offline review covered both coaches in both directions. The proposed terrain and steering changes bring the steepest sampled approaches from about 31 and 19 degrees to under eight degrees on each bank. The changes have yet to reach the game map. The cause of the stall and a separate report of falling through a bridge remain unresolved.
 
 A wider check of floating scenery and collision is planned. Other open reports include sparse ground cover, unfinished Harrowford exteriors, a sideways horse and floating driver hair. In a separate art trial, reed and sedge meshes retained their dimensions, texture coordinates and material assignments after import and reload. They remain outside the playable build.
+
+Playtesters had trouble telling spells apart in combat. Unreleased changes give spells distinct trails and impact shapes, show brief spell names for the player and nearby companions, and place a casting bar on the nearest visible enemy preparing a spell. Trade and rescue prompts take priority over companion spell names.
+
+Other source changes use movement between network updates to animate running in co-op and add a breaststroke and a stationary tread in water. They also address a camp guard’s stretched hair and a nameplate that still showed “Unnamed traveler” after the introduction to Mara.
+
+Jumping now costs stamina in source, and carrying sprint speed through a jump continues to drain it. Early outdoor bandits and several wilderness enemies take less damage from players. The level-three vampire encounter felt appropriately challenging in playtesting, so its tuning and Briarwatch difficulty remain unchanged.
+
+These changes received source review only. Build 2921 remains the latest packaged preview. Compilation, visual checks and a live co-op playtest of the changes are still pending.
