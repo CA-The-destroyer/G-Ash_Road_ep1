@@ -6488,3 +6488,11 @@ Other source changes use movement between network updates to animate running in 
 Jumping now costs stamina in source, and carrying sprint speed through a jump continues to drain it. Early outdoor bandits and several wilderness enemies take less damage from players. The level-three vampire encounter felt appropriately challenging in playtesting, so its tuning and Briarwatch difficulty remain unchanged.
 
 These changes received source review only. Build 2921 remains the latest packaged preview. Compilation, visual checks and a live co-op playtest of the changes are still pending.
+
+## 2026-12-24
+
+Unreleased changes give each hosted co-op world its own save, separate from solo play. The host keeps the party's progress and reserves the original host character. For older campaigns that lack a recorded host, the player selects the host character and the game copies the party on first resume, preserving the original save.
+
+To help guests return to the right character, the join screen preselects their recent traveler for the same server and checks the campaign identity. The host also attempts to save a travel checkpoint before a departing guest leaves the world. Build 2921 remains the latest playable preview. These changes still need compilation and a two-player check covering an older save, disconnect, host restart and rejoin.
+
+Overnight maintenance verified the code backup and removed ten obsolete build files totaling 1.44 GiB. Builds 2920 and 2921 were retained.
