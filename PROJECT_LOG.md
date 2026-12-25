@@ -6496,3 +6496,13 @@ Unreleased changes give each hosted co-op world its own save, separate from solo
 To help guests return to the right character, the join screen preselects their recent traveler for the same server and checks the campaign identity. The host also attempts to save a travel checkpoint before a departing guest leaves the world. Build 2921 remains the latest playable preview. These changes still need compilation and a two-player check covering an older save, disconnect, host restart and rejoin.
 
 Overnight maintenance verified the code backup and removed ten obsolete build files totaling 1.44 GiB. Builds 2920 and 2921 were retained.
+
+## 2026-12-25
+
+The Ash Road source batch 2922 adds a host roster and a Save Party Now command. Guests can choose among recent travelers and check the world number on an invitation. Recovering an unknown traveler ID now stops with an explanation to prevent accidental character creation.
+
+Party reports retain the first finder of each clue and let players regroup at earlier discoveries. The meeting completes when everyone who accepted is there together. Returning players get a recap and directions based on what the party discovered. Workshop companions can review and contribute missing supplies, and players can protect a selected stack from recycling for the session.
+
+Other source changes address remote running, swimming and spell cues. Rival patrols can fight near the Rill bridge. At Briarwatch, interrupting the Prelate's call can stop reinforcements while the spell still lands.
+
+Build 2921 remains the latest playable preview. Batch 2922 received source checks only. Compilation, co-op save recovery and rejoining, combat timing, visuals and performance remain unverified. The steep bridge approach, reported fall through the deck and wider terrain and collision survey remain open.
