@@ -6506,3 +6506,9 @@ Party reports retain the first finder of each clue and let players regroup at ea
 Other source changes address remote running, swimming and spell cues. Rival patrols can fight near the Rill bridge. At Briarwatch, interrupting the Prelate's call can stop reinforcements while the spell still lands.
 
 Build 2921 remains the latest playable preview. Batch 2922 received source checks only. Compilation, co-op save recovery and rejoining, combat timing, visuals and performance remain unverified. The steep bridge approach, reported fall through the deck and wider terrain and collision survey remain open.
+
+Later on 25 December, build 2922 became the latest local Windows preview. The client compiled and linked against the existing cooked content. Both launcher checks passed. The portable update from 2921 replaces three files and reuses 230. Both players need matching versions. There was no remote rollout or live co-op test. Resuming an older party, restarting the host and rejoining with the same character still need a two-player check.
+
+Batch 2923 remains unreleased. The host keeps two rotating checkpoints for managed parties. Recovery opens a separate copy to preserve the original campaign. The source also adds a wait when the next section of the Rill bridge lacks support and refunds the unused fare after a confirmed return from a blocked coach route. The steep approach and reported fall through the bridge still need inspection on foot and by coach in both directions.
+
+Other 2923 work includes raiders scavenging shields, fire arrows that leave wooden shields smouldering, veteran training and convoy contracts. Of 200 proposals, 132 have the requested behaviour in source and 68 are partial. Header generation and focused compiler checks ran, but 2923 has yet to be built or playtested. The new flight animation still needs cooking.
