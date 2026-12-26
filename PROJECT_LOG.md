@@ -6518,3 +6518,15 @@ Build 2924 is now the latest local Windows preview. It includes the 2923 source 
 The opening camp now has worn paths through the grass, a hide rack at the peltsmith’s bench and a stone fire bed beneath the cooking pot. Softer firelight and a smaller quest marker make faces easier to see. The build also adjusts running and turning and gives bloodfire spells a clearer warning without changing their damage or timing.
 
 The packaged game loaded the camp in solo play and exited cleanly. The visual comparison covers overcast daylight only. Both builds logged hair-rendering and wood-material warnings. Live co-op recovery and movement, the bridge crossing, combat effects and performance still need in-game checks. The new griffon flight animation remains outside the cook.
+
+## 2026-12-26
+
+The Ash Road reached local Windows preview 2930. Builds 2925 through 2930 passed launcher checks, and each has a portable patch from the preceding build. The latest patch replaces three files and reuses 242. No update was deployed remotely.
+
+Build 2925 added rotating host recovery copies and a separate checkpoint after the Briarwatch report. A small in-memory check confirmed rollback and retry. Build 2930 gives hosts more information about progress at risk during recovery and helps guests identify their returning traveler.
+
+Builds 2926 through 2929 revised camp lighting and paths, terrain textures, riverbanks, distant ridges, clouds and shoreline planting. Matched solo views showed a smoother river bend. A local comparison tool now highlights differences between captures for review. Distant hills still look uniform in places, and hair rendering, wood materials and map lighting warnings remain open.
+
+Build 2930 extends Rowan’s rescue at Reed Tarn so explorers can find a lead even if the rescue fails. The survivor can give testimony that the recovered dispatch cannot. The journal and innkeeper reflect the outcome. Other changes include timber approaches and wider supports at the Stone Rill bridge, limited coach recovery, clearer combat cues and more detail about crafting and equipment. Briarwatch retains its enemy numbers and damage.
+
+The new camp broom settled against its log in a separate solo check with the task assigned directly. Natural scheduling and multiplayer behavior remain unverified. Of 200 proposals, 26 have source implementations, 30 have partial changes and 144 received no new work in 2930. The build compiled and packaged but has not been played. The next checks are a two-player rescue, a save and rejoin, and a coach crossing in both directions.
