@@ -6582,3 +6582,19 @@ Launcher and patch checks passed. A solo session reached camp and exited cleanly
 A crash at Weaver's Cottage traced to a recurring hearth effect. The source now checks that the effect is still registered and its world is active. On the Harrowford to Stone Rill descent, a coach crept downhill while passengers struggled to dismount under attack. Source changes adjust braking and traction, open the active trip when a rider speaks to the driver and allow a roadside exit after a safe stop. Neither fix is in 2940. The crash and crossing need another playtest, and the cause of the crawl remains unconfirmed.
 
 Planned night ambushes would let passengers shoot from the moving coach. Each rider would receive special arrows, casters would also get two mana potions, and riders without bows could use a loaned bow regardless of class while aboard. A separate co-op proposal gives hardened hunting parties a chance to pursue isolated players after a warning, leaving time to explore and regroup.
+
+### Windows playtests 2941–2944
+
+Build 2944 is ready for local play. The portable patch updates 2943, and both co-op players need the same build. It has not been deployed remotely or published to the automatic update feed.
+
+Coach passengers can now defend themselves during ambushes, which are more likely at night. Each rider receives eight fire arrows, and spellcasters also receive two mana potions. Riders without a bow can borrow one aboard regardless of class. The loan ends when they leave the coach. Combat music, bow prompts and a count of remaining attackers explain the objective. Riders can switch to a clear seat or ask the driver to stop for a safe exit.
+
+In co-op, staying far from the group can draw three veteran hunters. A warning gives explorers time to regroup and cancel the pursuit before it starts. Briarwatch difficulty is unchanged.
+
+The bridge now checks for solid timber a second time when a footstep appears unsupported. The river and shoreline materials limit the stretching of ripples over time. Daylight, haze and morning mist changed, and volumetric fog now follows shadow quality independently of view distance. Other changes cover hoofbeats, horse calls, goblin strikes and falls, and the ruined toll sign. Elswyth now introduces her workshop problems before the player asks about them.
+
+### Verification and remaining travel issues
+
+After fixes to recurring effects, a solo playtest entered Weaver's Cottage at night, stayed inside for 21 seconds and returned to the road without crashing. The preceding conversation still needs a check. A disposable host campaign verified supply grants, ammunition use, reconnects, full packs and hunt thresholds. Both 2944 launchers passed their checks, and all six patch files matched the portable build.
+
+The coach still stalled on the Harrowford to Stone Rill approach in 2943. The wheels were grounded, but the collision report did not identify the obstacle. Build 2944 adds contact details for the next ride. The crossing, seat changes, moving shots, hunts and visual changes still need live checks in 2944.
