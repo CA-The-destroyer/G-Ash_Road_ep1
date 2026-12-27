@@ -6564,3 +6564,21 @@ The Ash Road build 2937 is available for local Windows playtesting. The survey i
 A camper can set aside supper for the watch and an injured sentry can request relief. Frost interventions now check for an active courier chase. A disarmed raider temporarily drops the same weapon, preserving its loot record. Inspect supports ten more item variants. Briarwatch retains its difficulty rules.
 
 The Windows build and launcher checks passed. The local patch from 2936 replaces three files and adds six, including three missing goblin vocal effects. No updater release was published. The five solo comparisons include a second look at texture loading in the valley and at the bridge. All six monitored ground textures reached full detail in both views after extending the initial streaming priority. The river and camp captures predate that change. The first street capture ended early and succeeded on retry. An existing hair rendering diagnostic remains. Sound playback, movement, encounter timing, co-op and performance still need playtesting.
+
+## 2026-12-27
+
+### Windows playtests 2938 to 2940
+
+The Ash Road builds 2938, 2939 and 2940 are available for local Windows playtesting with a portable patch for each step. Build 2940 replaces three files from 2939 and reuses existing game content. Both players need 2940 for the new combat feedback. No update went to the automatic launcher feed.
+
+The opening follows the narration from the canopy to the campfire and Mara. The camera checks for obstacles and adjusts its framing to the distance from her seat. A steady view remains available. Weapon contact now guides shoulder and hip reactions, and remote characters plant their feet on sharp turns. Briarwatch difficulty and damage calculations are unchanged.
+
+Hosted Worlds can compare recovery copies before players choose one. The comparison flags changes to packs, private storage, coins and individual quest rewards, even when the reward count stays the same. Guests can retry an unanswered point request after rejoining the same world with the same hero. The host decides the result. The save format is unchanged.
+
+Launcher and patch checks passed. A solo session reached camp and exited cleanly. Recovery checks used disposable databases. Two-machine reconnects, interrupted requests and combat timing still need live checks. Playtesting found that Mara's hands and approach need work and the dagger is hard to see. Short deer bounds, missing hoofbeats and frequent horse calls remain open.
+
+### Unreleased fixes and planned encounters
+
+A crash at Weaver's Cottage traced to a recurring hearth effect. The source now checks that the effect is still registered and its world is active. On the Harrowford to Stone Rill descent, a coach crept downhill while passengers struggled to dismount under attack. Source changes adjust braking and traction, open the active trip when a rider speaks to the driver and allow a roadside exit after a safe stop. Neither fix is in 2940. The crash and crossing need another playtest, and the cause of the crawl remains unconfirmed.
+
+Planned night ambushes would let passengers shoot from the moving coach. Each rider would receive special arrows, casters would also get two mana potions, and riders without bows could use a loaned bow regardless of class while aboard. A separate co-op proposal gives hardened hunting parties a chance to pursue isolated players after a warning, leaving time to explore and regroup.
