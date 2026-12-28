@@ -6622,3 +6622,11 @@ Build 2948 added gravel relief. Build 2949 switched the river from fixed sky and
 An isolated mine check covered the lower landings and approaches to 60 stations. A database check covered separate practice choices for two characters and blocked repeat claims. The coach crossing, ladder traversal, complete job conversations and live co-op recovery still need playtesting.
 
 Five paired solo views showed the largest visible change on the river. One camp capture ended early without a recorded cause and succeeded on retry. Four existing physics warnings remain for a volume, grass and a river rock. Sustained performance and appearance on AMD hardware remain unverified.
+
+### Harrowford and progression in Windows playtests 2950 through 2954
+
+The Ash Road received five more local Windows playtests. Builds 2950 and 2951 introduced eleven Harrowford buildings, revised interior lighting and furnishings, and moved three homes to clear interactive trees and a worker. Paired exterior and interior views covered all eleven sites.
+
+Builds 2952 and 2953 added village errands, mine reports, workshop kits, class techniques, local loot alternatives and equipment comparisons. Bandits gained new positioning and support choices. The new class techniques exclude Briarwatch to preserve its difficulty. Live balance and co-op behavior still need review.
+
+Build 2954 added two investigations beneath the Orchard and Hill houses. Both solo routes recorded four discoveries and returned upstairs by ladder using reduced capture settings. Orchard rejected an attempt to open the passage before reading the clue. A memory limit interrupted the first Orchard run after finding the evidence. After a reload, the passage initially reported a blockage. Inspecting the evidence again restored access. Reliable reopening, play with the full cast and co-op remain unverified. These builds and patches were prepared locally.
