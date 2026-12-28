@@ -6598,3 +6598,27 @@ The bridge now checks for solid timber a second time when a footstep appears uns
 After fixes to recurring effects, a solo playtest entered Weaver's Cottage at night, stayed inside for 21 seconds and returned to the road without crashing. The preceding conversation still needs a check. A disposable host campaign verified supply grants, ammunition use, reconnects, full packs and hunt thresholds. Both 2944 launchers passed their checks, and all six patch files matched the portable build.
 
 The coach still stalled on the Harrowford to Stone Rill approach in 2943. The wheels were grounded, but the collision report did not identify the obstacle. Build 2944 adds contact details for the next ride. The crossing, seat changes, moving shots, hunts and visual changes still need live checks in 2944.
+
+## 2026-12-28
+
+### Windows playtests 2945 through 2949
+
+The Ash Road received five local Windows playtests and portable patches. Both launchers passed their checks for each build. The patches have not been deployed remotely or published to the update feed.
+
+Build 2945 adjusted Mara's approach, gave the coach more room to prepare for the bridge grade and made ambush controls easier to find. Hosts can compare local checkpoint times before restoring a co-op campaign. Builds 2945 and 2946 also expanded village jobs, workshop guidance, recycling estimates, mastery practice and ranged combat.
+
+### Mine work and village relationships
+
+Build 2947 added three lower mine routes with ore seams and crew jobs. Build 2948 connected the work to residents above ground. Each character can report a completed job and choose mining or woodcutting practice. Earlier completions count so players need not repeat the work. Patrol favours now lead to 24 optional exchanges that can earn trust. Progress persists after the first hand-in. Unreported patrol errands still end with the session.
+
+Workshop filters now show upgrades for gear a player owns and where to look for supplies. Cache contents and melee responses gained more variety. Briarwatch difficulty and the save format stayed unchanged.
+
+### River reflections, terrain and lighting
+
+Build 2948 added gravel relief. Build 2949 switched the river from fixed sky and capture reflections to the scene reflection method so trees and bridge supports can appear in the current. Rain changes the sheen of the ground, which dries gradually. Other changes cover ripples around rocks and swimmers, valley haze, softer shadows, firelight and equipment finishes.
+
+### Verification and open issues
+
+An isolated mine check covered the lower landings and approaches to 60 stations. A database check covered separate practice choices for two characters and blocked repeat claims. The coach crossing, ladder traversal, complete job conversations and live co-op recovery still need playtesting.
+
+Five paired solo views showed the largest visible change on the river. One camp capture ended early without a recorded cause and succeeded on retry. Four existing physics warnings remain for a volume, grass and a river rock. Sustained performance and appearance on AMD hardware remain unverified.
