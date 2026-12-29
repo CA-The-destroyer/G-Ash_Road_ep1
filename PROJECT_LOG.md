@@ -6640,3 +6640,43 @@ The inventory now suggests 250 outfits using existing gear. At 50 patrol positio
 Launcher and patch checks passed. A standalone check covered trial selection, eligibility and duplicate suppression. The cellar exit after reload, combat balance and co-op rewards still need live playtesting. The Episode 1 review also found gaps in evidence for a continuous campaign with earned gear, recovery after a host restart and a complete coach round trip.
 
 Build 2956 compiled and passed a local staging and launcher check. It adds bow draw sounds, surface-specific arrow impacts and more variation in bandit cries. In-game audio verification and remote deployment remain unconfirmed.
+
+### Roadside stories and local Windows playtests 2957 through 2961
+
+Build 2957 introduced 50 roadside stories. Build 2958 corrected several locations and gave Pippa, Alden and Lethra all 50 tales. Players can keep a lead private or share it with nearby companions. The journal follows the lead into the investigation, leaving discoveries and rewards to be earned at the site. The three bards have distinct written endings. Voice samples remain outside the game.
+
+A private test client with the location corrections confirmed one saved outcome for every story in solo and local co-op. Both players contributed in each co-op run. The tests positioned characters and prepared prerequisites with rendering and roaming threats disabled. Ordinary exploration and alternate endings still need review.
+
+The playtests added crafting milestones, equipment comparisons, item guidance and more varied loot and enemy reactions. Briarwatch difficulty stayed unchanged. Human story characters gained 29 appearances. Players can sit at the inn for Three Throws. The larger collection of ten 3D inn games remains a separate prototype.
+
+### Coach travel, co-op recovery and camp artwork
+
+Builds 2959 and 2960 added standing, seat changes, movement between fixed positions and safe exit requests on the coach. In a local connection test, the same guest joined twice. Inventory and location persisted through disconnects and host shutdown. Rejoining after a host restart and recovering a trip in progress remain open.
+
+A horse's foreleg struck the terrain beside the rock on the descent to Stone Rill. Build 2961 smoothed both approaches and realigned the bridge rails. An empty coach crossed in both directions in a private check. All 44 collision checks against the rails passed with a player-sized shape. Passenger journeys, co-op crossings and walking the bridge still need playtesting.
+
+The camp flag now moves with the wind. The garment clues moved clear of the anvil, and the alchemy bench gained an illustrated page and revised finishes. A local co-op guest saw goblin movement, attack and death after changes to club grip and posture. The full fallen pose remains unverified.
+
+Build 2961 passed both launcher checks and is available locally for Windows. Both players need the same build. No portable or remote update accompanied these five playtests.
+
+## 2026-12-29
+
+### Local Windows playtests 2962 through 2965
+
+Build 2965 is the latest local playtest of The Ash Road. Both co-op players need the same build. These builds passed local launcher checks. There was no portable release or remote deployment. Briarwatch difficulty stayed unchanged.
+
+In build 2962, an occupied coach passed all five bridge checkpoints in both directions. All 44 rail collision checks passed. The test started near the bridge and bypassed booking. Paid trips, restored journeys, networked passengers and walking the deck still need testing. In builds 2962 and 2963, a guest rejoined after a host restart with inventory, abilities and position intact. Both tests used a direct local connection.
+
+Players can now set a loose object down within 2.5 metres horizontally of its original spot without triggering a household investigation. Taking owned goods still counts as theft. Only NPCs can be pickpocketed. Repeated witnessed offences can bring a warning, a call to the watch and a confrontation. Controlled checks covered theft transactions and party protection. Witness behaviour in ordinary play remains unverified. Build 2962 also brought the ten tabletop games into the campaign for hands-on review.
+
+### Combat and clothing
+
+Build 2963 added queued guard recovery and covered thrusts with compatible weapons. Build 2964 added temporary wound marks and physics-assisted falls on supported rigs. The host retains control of corpse location and loot. A local co-op guest saw a goblin approach, attack and fall after a controlled finishing hit. The body overlapped the player and the weapon stayed in its grip. Continuous motion and falls on uneven ground need review.
+
+Build 2965 reuses fitted garments and their UVs to vary linen, wool and hemp without making a separate texture set for every wearer. A solo check confirmed material bindings on seven characters. The peltsmith's apron sits away from his chest and some bandit sleeves still fit too closely.
+
+### Prepared changes awaiting a build
+
+Work after 2965 adds class-specific weapon movement, more varied enemy recovery and clothing that darkens in rain. Players will be able to compare equipment tradeoffs, track a gear goal for the session and see guidance for the next field trial. Patrol replies and bard stories use each character's journal progress to avoid revealing another player's outcome.
+
+The campaign source now connects the inn games to music and recorded reactions from Nella and Jory. Table music yields to nearby bards and combat to avoid overlapping scores. The standalone preview produced audible music after a listener placement fix. The campaign audio files passed integrity checks. Playback, voice quality, clothing in motion and co-op journal behaviour still need review in a new build.
