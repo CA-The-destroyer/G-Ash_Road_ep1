@@ -6680,3 +6680,21 @@ Build 2965 reuses fitted garments and their UVs to vary linen, wool and hemp wit
 Work after 2965 adds class-specific weapon movement, more varied enemy recovery and clothing that darkens in rain. Players will be able to compare equipment tradeoffs, track a gear goal for the session and see guidance for the next field trial. Patrol replies and bard stories use each character's journal progress to avoid revealing another player's outcome.
 
 The campaign source now connects the inn games to music and recorded reactions from Nella and Jory. Table music yields to nearby bards and combat to avoid overlapping scores. The standalone preview produced audible music after a listener placement fix. The campaign audio files passed integrity checks. Playback, voice quality, clothing in motion and co-op journal behaviour still need review in a new build.
+
+### Local Windows playtests 2970 through 2975
+
+Build 2975 is now the latest local playtest of The Ash Road. Both players need the same build. All six previews passed launcher checks. There was no remote deployment or change to Briarwatch difficulty.
+
+Build 2970 brought the four preparation batches into the campaign, including inn music and recorded reactions. Builds 2970 through 2973 adjusted movement during combat and casting, animal strides, equipment planning and clothing. A solo player walked, sprinted and cast Ember Spark into open space. The check ran without sound, so campaign music and voices still need a listening pass.
+
+Build 2974 sets a 15-minute return timer for eligible cleared patrols and habitats. Surviving enemies, visibility and population limits can delay a return. When enemies defeat each other without player involvement, eligible remains can weather after 150 seconds while retaining loot. A local co-op check confirmed saved deadlines. It ended before they elapsed.
+
+Build 2975 introduced distinct club-wielding goblins and hobgoblins with fitted grips, layered skin and reflective eyes. In two scripted co-op encounters the guest saw movement, attacks, falls and deaths. Grip overlap, bright edges during a fall and limited gaze movement remain visible.
+
+### Unreleased travel, combat and creature changes
+
+Five coach stall notices pointed to characters blocking the route. The new source lets a fast coach knock a hostile bandit or goblin aside on contact when there is room to land. It also revises bridge approaches, hoof sounds, driver posture, night lighting and cart impacts. Two older road meshes still need editor work. A booked journey in both directions remains unverified.
+
+Further source changes address overlapping arrow damage reductions on road bandits, interruptible healing, burn damage, dog movement, placeholder residents and mine entrances. These changes have not been built into a playable preview.
+
+Two private revisions of six ghoul models and twelve gestures each passed import and reopen checks. The importer used the first frame to recover invalid bind poses. Movement and shading still need visual review before campaign use.
