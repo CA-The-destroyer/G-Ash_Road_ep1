@@ -6630,3 +6630,13 @@ The Ash Road received five more local Windows playtests. Builds 2950 and 2951 in
 Builds 2952 and 2953 added village errands, mine reports, workshop kits, class techniques, local loot alternatives and equipment comparisons. Bandits gained new positioning and support choices. The new class techniques exclude Briarwatch to preserve its difficulty. Live balance and co-op behavior still need review.
 
 Build 2954 added two investigations beneath the Orchard and Hill houses. Both solo routes recorded four discoveries and returned upstairs by ladder using reduced capture settings. Orchard rejected an attempt to open the passage before reading the clue. A memory limit interrupted the first Orchard run after finding the evidence. After a reload, the passage initially reported a blockage. Inspecting the evidence again restored access. Reliable reopening, play with the full cast and co-op remain unverified. These builds and patches were prepared locally.
+
+### Field trials, equipment and combat audio
+
+Build 2955 is available as a local Windows playtest and a three-file patch for portable build 2954. Each character can pursue 20 class trials and 60 shared hunts. The game records each completed trial and its XP together to prevent repeat awards. Briarwatch and crypt fights remain outside this reward system to preserve their difficulty.
+
+The inventory now suggests 250 outfits using existing gear. At 50 patrol positions, the first enemy can carry one of five local alternatives in place of a basic supply stack. Enemies gained 200 situational movement choices with combat history tips. The Orchard and Hill cellars now check where a returning player lands so a guest inside a hidden room can leave without learning another player's clue.
+
+Launcher and patch checks passed. A standalone check covered trial selection, eligibility and duplicate suppression. The cellar exit after reload, combat balance and co-op rewards still need live playtesting. The Episode 1 review also found gaps in evidence for a continuous campaign with earned gear, recovery after a host restart and a complete coach round trip.
+
+Build 2956 compiled and passed a local staging and launcher check. It adds bow draw sounds, surface-specific arrow impacts and more variation in bandit cries. In-game audio verification and remote deployment remain unconfirmed.
