@@ -6706,3 +6706,11 @@ Build 2976 is available for local Windows playtests of The Ash Road. Both co-op 
 The bridge approaches now use timber boards with consistent grain and fitted road surfaces. Two landscape cells initially replaced the surveyed grade and shifted the restored player position. Rebuilding them with the corrected heights restored the original camera position. The landscape update adds wheel wear, verge growth and scanned rock outcrops. It reuses available assets. Four additional surface sets remain unavailable.
 
 Both launchers passed their checks. Before and after images from disposable solo sessions match in position and angle at Harrowford and the Rill crossing. These views establish the visible changes only. A coach drive in both directions, co-op recovery and combat balance still need playtesting. The separate creature studies remain outside this build.
+
+### Build 2977 and north road encounters
+
+Build 2977 is available for local Windows playtests of The Ash Road. Two kobolds guard a road cut. Farther along the road, an orc and a mossback bugbear can encounter a pair of gnolls. The host uses rules for 14 factions to decide when groups cooperate, defend territory or attack. Shared encounters and arrival groups stand in for membership. Individual contracts and command histories remain untracked. The rules add no new werewolf population and leave Briarwatch difficulty unchanged.
+
+The four new opponents have distinct movement, attack and death animations. The team refitted the kobold and corrected animation weights that pulled parts of the other models out of shape during combat. Six ghoul designs now have two clothing variants each. Their appearance can change on a later encounter without changing how the game tracks wounds or saves.
+
+The launcher check passed. In one of three solo sessions, the gnolls and the orc crew selected each other as targets from 56 to 60 metres away. The gnolls then closed on the orc. The sessions also covered the kobolds and one ghoul at Harrowford graveyard. Nearby trees were hidden for some close-up images. Visible seams, some stretching and a gnoll shading warning remain. Co-op, combat balance and the revised night coach ambush, which places archers about 80 metres away where terrain permits, still need playtesting.
