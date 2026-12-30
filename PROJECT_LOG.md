@@ -6698,3 +6698,11 @@ Five coach stall notices pointed to characters blocking the route. The new sourc
 Further source changes address overlapping arrow damage reductions on road bandits, interruptible healing, burn damage, dog movement, placeholder residents and mine entrances. These changes have not been built into a playable preview.
 
 Two private revisions of six ghoul models and twelve gestures each passed import and reopen checks. The importer used the first frame to recover invalid bind poses. Movement and shading still need visual review before campaign use.
+
+### Build 2976 and the Rill crossing
+
+Build 2976 is available for local Windows playtests of The Ash Road. Both co-op players need the same build. The previously described coach, combat and village changes are included. Returning riders can recover their seats independently, and the save menu identifies positions held at the last coach checkpoint. Club-wielding goblins and hobgoblins also received grip and gaze adjustments. Briarwatch retains its existing difficulty rules.
+
+The bridge approaches now use timber boards with consistent grain and fitted road surfaces. Two landscape cells initially replaced the surveyed grade and shifted the restored player position. Rebuilding them with the corrected heights restored the original camera position. The landscape update adds wheel wear, verge growth and scanned rock outcrops. It reuses available assets. Four additional surface sets remain unavailable.
+
+Both launchers passed their checks. Before and after images from disposable solo sessions match in position and angle at Harrowford and the Rill crossing. These views establish the visible changes only. A coach drive in both directions, co-op recovery and combat balance still need playtesting. The separate creature studies remain outside this build.
