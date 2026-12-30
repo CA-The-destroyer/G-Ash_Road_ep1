@@ -6736,3 +6736,17 @@ Travel capes, flags and hanging cloth respond to weather. Build 2987 captures sh
 Build 2988 includes 80 sounds across ten species, with two takes each for alerts, attacks, wounds and deaths. The harpy now has a screech. Six ghoul roles use pitch variations from the existing recordings. Briarwatch difficulty is unchanged.
 
 Both Windows launcher checks passed for the local preview. Samples from all ten species were heard outside the game. The latest cloth changes, frame pacing and in-game sound mix still need a live check. The prepared capture tools remain separate from the playable build.
+
+### Field orders, equipment and combat in builds 2989 through 2992
+
+Hunters can take 15 field orders from Seren or the camp Peltsmith. The party shares credit for earlier victories, while each hunter chooses a payment and earns specialist access individually. Four pairs of deliveries unlock rare refits for 23 fully improved items. Refitting preserves wear. Returning enemies can carry trade materials without changing the loot on existing bodies.
+
+Weapon weight now affects how characters prepare for a strike and recover from it. Hunting pairs can approach from different sides and take turns pressing an attack. To let archers cancel a draw without firing, the mouse controls now use the right button to draw and the left to shoot. Releasing the right button lowers the bow. Briarwatch difficulty remains unchanged.
+
+### Road encounters and household interactions in build 2993
+
+After a quiet walk from Harrowford to the old fort, the team added a knife fighter and an archer to a woodland circuit south of the fort. They patrol independently of the bounty. The reason for the empty journey remains open, and the new patrol still needs a check on foot.
+
+Players can choose an item from an NPC's pockets before attempting a theft. Salvaging a stolen iron dagger preserves its ownership history. The preview also adds wet footsteps, drop sounds that respond to impact, coach reins, revised inn furnishings and a choice of cursive or print for books.
+
+All five builds were staged as private Windows previews and passed launcher checks. Disposable campaign checks covered field orders and specialist refits. A separate bow check used simulated network calls. The latest changes still need in-game checks for sound balance, shoreline collision, interior fit and multiplayer behaviour. No public build was released.
