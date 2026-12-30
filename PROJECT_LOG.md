@@ -6714,3 +6714,25 @@ Build 2977 is available for local Windows playtests of The Ash Road. Two kobolds
 The four new opponents have distinct movement, attack and death animations. The team refitted the kobold and corrected animation weights that pulled parts of the other models out of shape during combat. Six ghoul designs now have two clothing variants each. Their appearance can change on a later encounter without changing how the game tracks wounds or saves.
 
 The launcher check passed. In one of three solo sessions, the gnolls and the orc crew selected each other as targets from 56 to 60 metres away. The gnolls then closed on the orc. The sessions also covered the kobolds and one ghoul at Harrowford graveyard. Nearby trees were hidden for some close-up images. Visible seams, some stretching and a gnoll shading warning remain. Co-op, combat balance and the revised night coach ambush, which places archers about 80 metres away where terrain permits, still need playtesting.
+
+## 2026-12-30
+
+### Hunting and creature encounters in builds 2978 through 2981
+
+The Ash Road added six hunts to the local Windows playtest. Hunters can follow signs to the owlbear and ferric rooter under the western canopy, the harpy and gargoyle on the eastern ridge, and the glass mire and coffer mimic at Fox Tarn. The journal uses prior defeats to show the next uncleared site. Clearing both hunts in a pair opens a field order with a choice of rewards. Each hunter supplies their own materials.
+
+Roaming creatures now favor suitable cover, terrain and water. The team revised the kobold’s guard, the bugbear’s fur and wrist fit, ghoul clothing and the harpy’s flight feathers. Controlled solo sessions showed all six hunt creatures at their sites and damage during three attack sequences. Harpy feather spacing and talon contact still need review.
+
+### Stone Rill homes and routines in builds 2982 through 2985
+
+Six furnished buildings replaced the old shells. Seven residents now walk home after work and sleep in beds. Five roofs use thatch with damp edges and soot near chimneys. The smithy retains shingles. Wear now follows use and exposure so buildings and equipment look lived in.
+
+Solo checks covered entry and exit at all six buildings, a crouched lockpick attempt and the residents’ night and morning routines. Prepared keys opened two doors. Acquiring those keys through theft or quests, witness reactions and co-op remain unverified. Residents still sleep in their daytime clothing.
+
+### Cloth movement and creature sounds in builds 2986 through 2988
+
+Travel capes, flags and hanging cloth respond to weather. Build 2987 captures showed travelling folds, but some creases turned dark and the banner appeared detached. Build 2988 added cord loops and a sewn header, softened fold shading and removed a timing threshold that skipped cape updates.
+
+Build 2988 includes 80 sounds across ten species, with two takes each for alerts, attacks, wounds and deaths. The harpy now has a screech. Six ghoul roles use pitch variations from the existing recordings. Briarwatch difficulty is unchanged.
+
+Both Windows launcher checks passed for the local preview. Samples from all ten species were heard outside the game. The latest cloth changes, frame pacing and in-game sound mix still need a live check. The prepared capture tools remain separate from the playable build.
