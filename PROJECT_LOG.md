@@ -6750,3 +6750,21 @@ After a quiet walk from Harrowford to the old fort, the team added a knife fight
 Players can choose an item from an NPC's pockets before attempting a theft. Salvaging a stolen iron dagger preserves its ownership history. The preview also adds wet footsteps, drop sounds that respond to impact, coach reins, revised inn furnishings and a choice of cursive or print for books.
 
 All five builds were staged as private Windows previews and passed launcher checks. Disposable campaign checks covered field orders and specialist refits. A separate bow check used simulated network calls. The latest changes still need in-game checks for sound balance, shoreline collision, interior fit and multiplayer behaviour. No public build was released.
+
+### Exploration music in build 2994
+
+Eight new recordings join the 29 existing tracks. The outdoor selection changes with the time of day. To avoid abrupt switches when a traveller briefly crosses a settlement boundary, the game usually waits 18 seconds before starting an 18-second crossfade. Turning back can reverse the blend. Playtesting confirmed the music played. Listening across repeated boundary crossings remains open.
+
+### Stone Rill interiors and the Black Fern camp in builds 2995 and 2996
+
+Six Stone Rill homes now share revised hearths and household goods. At Black Fern, the widow leaves her post to sit by a fire and warm her hands. Reduced-memory captures covered the crossing trader’s home and the widow’s predawn routine. Other homes, flame placement and the widow’s return to work still need review.
+
+### Rusk’s sealed orders in build 2997
+
+The Grey Banner packet at the Old Fort had a distinctive wax seal, but inspecting it opened an unrelated book. The quest also stopped when the distant watch was unavailable. Players can now read Rusk’s instructions and collect the evidence at the fort. The living watch still handles the warrant and payment. A playtest confirmed the correct orders opened. Collection, payment and co-op still need separate confirmation.
+
+All four incremental Windows previews passed launcher checks. No public build was released.
+
+### Unreleased art repairs and open playtest issues
+
+The team prepared texture mapping repairs on 118 source copies, including a restored alchemy workbench layout. These remain outside the playable previews pending material, rig and in-game checks. Further work covers the fishing and market props, the cape’s shoulder fit, the shared merchant appearance on the False Toll guards and a hidden quest prompt in Maelin’s trade screen.
