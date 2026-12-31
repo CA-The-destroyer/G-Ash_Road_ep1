@@ -6778,3 +6778,25 @@ The local Windows preview passed its launcher check. Once clear of camp, Elin ca
 The next revision keeps Elin’s route and adjusts how she matches a slow guide, turns and times her steps. In a simulation with three brief pauses, she started walking once instead of four times at both 30 and 60 frames per second. Foot timing still needs a check with the actual animations in game.
 
 The fishing room and market now have revised fish, nets, woven baskets, textiles and pottery in the art preview. All 42 asset packages were saved in a private engine import. Windows packaging stopped to preserve memory during playtesting. Build 2999 has yet to compile or receive an in-game review. Build 2998 remains the latest playable preview.
+
+## 2026-12-31
+
+### Local Windows previews 2999 through 3004
+
+Build 3004 is the latest local playtest of The Ash Road. All six previews passed their launcher checks. Incremental builds reused the existing game content so the latest art update added only 21.7 MiB. There was no public release. Briarwatch difficulty and save formats are unchanged.
+
+### Episode 1, equipment and rewards
+
+Maelin now counts intact, unstolen supplies in the pack and explains the reward choices. The toll investigation follows the order in which players find evidence. Wynn can give her account at the loom. The Grey Banner journal distinguishes inspecting the seal from taking the orders and explains who can share the bounty.
+
+Players can compare three payments on each of 15 field orders before handing over supplies. The review shows what will remain for a selected equipment refit. Container controls support taking only what fits and can point out a spare weapon if the equipped one breaks. Quest handoffs, payments and partial collection still need live solo and co-op checks.
+
+### Travel, homes and workshops
+
+Elin now adjusts her pace to her guide. The hand axe keeps its grip through a reversal, and a controlled camp check showed Mara seated on the log. Elin’s stride and the axe swing still need review in motion. Mud sounds now build as soil takes on rain, while standing water responds immediately.
+
+In-game comparisons showed clearer trout fins, stronger ink on the route chart, more natural grain on wooden dishes and more varied rope and orchard displays. The latest two private camera runs exited normally at reduced settings. A centaur spawned without the earlier failed animation lookups. Its combat movement remains unverified.
+
+### Graphics work still under review
+
+Build 3004 includes changes to firelight, airborne dust, camera focus and equipment finishes. Separate lighting and motion checks remain open. Some orchard fruit still catches too much light, and seven material references in the town run lacked support for repeated mesh instances. Those props may display a default surface until corrected.
