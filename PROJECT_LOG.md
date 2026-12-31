@@ -6800,3 +6800,17 @@ In-game comparisons showed clearer trout fins, stronger ink on the route chart, 
 ### Graphics work still under review
 
 Build 3004 includes changes to firelight, airborne dust, camera focus and equipment finishes. Separate lighting and motion checks remain open. Some orchard fruit still catches too much light, and seven material references in the town run lacked support for repeated mesh instances. Those props may display a default surface until corrected.
+
+### Windows previews 3005 and 3006
+
+Build 3005 brought the lighting, dialogue camera and material fixes into the local Windows preview. Several props now use individual meshes to avoid the checkerboard surface seen on repeated objects. The cost of drawing those props separately still needs measurement. The model audit now guides replacements in stages so playtesting can continue.
+
+Build 3006 adds a breached watchtower, gate and ruined walls around the Old Fort camp. It also updates Harrowford’s market and workshops, gives the healer’s ledger bound pages and clarifies which supplies Maelin will accept. The fort still needs checks for collision and access to the orders.
+
+### Coach travel and ambushes
+
+Riders were vulnerable while stuck on the bench during an attack. In 3006, Alt+G requests a safe landing during an ambush. The driver holds the seat so the rider can fight on foot and press Alt+G beside the bench to reboard on the same fare. An ordinary dismount can still end the fare.
+
+The driver has 11 travel remarks, six directional fire-arrow warnings and a call for help. Quiet remarks draw on the weather, daylight and road conditions after one to two minutes of movement. The patch also changes hoofbeats, keeps torch flames with the moving coach and adjusts uphill starts and approaches to intermediate stops.
+
+Both local builds passed standard and low-memory launcher checks. All 18 driver recordings are in the 3006 package. The frequency of horse pauses, voice timing and reboarding in solo and co-op play remain unverified. Neither build was publicly released.
