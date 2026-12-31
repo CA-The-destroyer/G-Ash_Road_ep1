@@ -6768,3 +6768,13 @@ All four incremental Windows previews passed launcher checks. No public build wa
 ### Unreleased art repairs and open playtest issues
 
 The team prepared texture mapping repairs on 118 source copies, including a restored alchemy workbench layout. These remain outside the playable previews pending material, rig and in-game checks. Further work covers the fishing and market props, the cape’s shoulder fit, the shared merchant appearance on the False Toll guards and a hidden quest prompt in Maelin’s trade screen.
+
+### Elin’s return to Harrowford in build 2998
+
+The local Windows preview passed its launcher check. Once clear of camp, Elin can follow her guide’s recent path through the trees, try a detour if she stalls and walk home if left behind. The quest credits her return to Seren only when she reaches Harrowford. A playtest confirmed that she found her way out of the woods and made it home. Her running still looked uneven, and co-op remains unverified.
+
+### Unreleased movement and Harrowford art for build 2999
+
+The next revision keeps Elin’s route and adjusts how she matches a slow guide, turns and times her steps. In a simulation with three brief pauses, she started walking once instead of four times at both 30 and 60 frames per second. Foot timing still needs a check with the actual animations in game.
+
+The fishing room and market now have revised fish, nets, woven baskets, textiles and pottery in the art preview. All 42 asset packages were saved in a private engine import. Windows packaging stopped to preserve memory during playtesting. Build 2999 has yet to compile or receive an in-game review. Build 2998 remains the latest playable preview.
