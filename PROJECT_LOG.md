@@ -6846,3 +6846,13 @@ To make the ridge fights more challenging without weakening archery elsewhere, h
 River sound now follows the water’s footprint to keep it off dry ridges. Wind and rain start at different points in their loops to reduce low-frequency rumble. The preview also revises coach movement, hoofbeats and lanterns. Finding the Grey Banner orders before accepting the warrant now creates a journal lead. Taking everything from a shared container leaves named equipment for players to choose individually.
 
 Both local previews passed standard and low-memory launcher checks. Neither was publicly released. Build 3018 still needs an in-game replay of the lunge, visual and audio review, and checks of combat balance, coach travel, journal progress after reload and shared loot in co-op. The wider art and asset replacement work remains open.
+
+## 2027-01-01
+
+### Coach hoofbeats in The Ash Road
+
+Local Windows preview 3019 gave the coach horse distinct sounds on packed dirt, timber, stone, grass, mud and shallow water. Hoofbeats soften with distance and during driver dialogue. Nearby hard surfaces can add a short reflection.
+
+The synthetic knock still sounded repetitive, so preview 3020 replaced it with 96 edited hoof samples. Each strike follows a foot plant in the animation. The isolated canter preview was approved, and the packaged audio matched it. Travel speed and physics stayed the same.
+
+Both previews passed standard and low-memory launcher checks. Neither was publicly released. In-game listening, transitions between surfaces and co-op playback remain unverified. A later packaging change tells future full builds to include the hoof samples. That setting has yet to be checked in a full build.
