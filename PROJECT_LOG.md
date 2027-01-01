@@ -6832,3 +6832,17 @@ The vendor compares repairs with replacement costs. Sabeth’s fitting shows how
 ### Verification still needed
 
 The launcher checks did not exercise gameplay. Live checks remain for coach pauses and reboarding, weapon and prop placement, co-op quest credit, and saving and restoring the ending.
+
+### Windows previews 3017 and 3018
+
+Build 3017 fixed a nighttime loading crash by reusing the packaged coach flame effect. A solo night run reached gameplay with both coaches lit and exited normally.
+
+A separate crash occurred during the Ash Hound’s lunge. The ground effect cleared its timer before it finished using the timer’s data. Build 3018 keeps that data alive through cleanup and applies the same fix to similar effects. The hound also gained fitted fur and now kicks up textured shale.
+
+### Ridge encounters, weather and shared loot
+
+To make the ridge fights more challenging without weakening archery elsewhere, harpies close faster and bank when they see a bow drawn. Gargoyles resist non-holy arrows and take less damage from lingering fire. Lightning still works well against harpies, and holy arrows retain their advantage against gargoyles.
+
+River sound now follows the water’s footprint to keep it off dry ridges. Wind and rain start at different points in their loops to reduce low-frequency rumble. The preview also revises coach movement, hoofbeats and lanterns. Finding the Grey Banner orders before accepting the warrant now creates a journal lead. Taking everything from a shared container leaves named equipment for players to choose individually.
+
+Both local previews passed standard and low-memory launcher checks. Neither was publicly released. Build 3018 still needs an in-game replay of the lunge, visual and audio review, and checks of combat balance, coach travel, journal progress after reload and shared loot in co-op. The wider art and asset replacement work remains open.
