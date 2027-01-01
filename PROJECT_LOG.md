@@ -6814,3 +6814,21 @@ Riders were vulnerable while stuck on the bench during an attack. In 3006, Alt+G
 The driver has 11 travel remarks, six directional fire-arrow warnings and a call for help. Quiet remarks draw on the weather, daylight and road conditions after one to two minutes of movement. The patch also changes hoofbeats, keeps torch flames with the moving coach and adjusts uphill starts and approaches to intermediate stops.
 
 Both local builds passed standard and low-memory launcher checks. All 18 driver recordings are in the 3006 package. The frequency of horse pauses, voice timing and reboarding in solo and co-op play remain unverified. Neither build was publicly released.
+
+### Local Windows previews 3007 through 3016
+
+All ten incremental previews linked and passed the standard and low-memory launcher checks. They reuse the existing packaged content. None was released publicly.
+
+Episode 1 now distinguishes a readable dispatch from a messenger who has yet to arrive. Either rescued witness can give an account independently. Linnet distinguishes a single account from corroboration, while the messenger still needs both. The Old Fort map keeps the initial search broad and points back to the packet when it is time to collect the orders. Solo players can choose to save the Briarwatch ending at the ledger and keep playing.
+
+### Coach travel, combat and equipment
+
+The coach retains its request for the road ahead through brief loading stops. Horse animation now accounts for the time between passenger movement updates. The driver has 32 recordings, including a recall after riders leave to fight. A short notice can delay a road remark instead of losing it for the whole interval.
+
+The bow now warns of nearby cover and reports immediate health loss on impact. Confirmed blocks can deflect an ordinary attacker’s weapon. Clearer attack cues preserve Briarwatch’s difficulty. New archer loot reflects the arrows fired, although unloading an archer before defeat can lose the earlier shot count.
+
+The vendor compares repairs with replacement costs. Sabeth’s fitting shows how a backpack swap affects capacity and weight. Shared art now covers more held and dropped weapons, roadside carts, supply crates, kitchen tools and ledgers. Some older meshes remain for collision and fallback use.
+
+### Verification still needed
+
+The launcher checks did not exercise gameplay. Live checks remain for coach pauses and reboarding, weapon and prop placement, co-op quest credit, and saving and restoring the ending.
