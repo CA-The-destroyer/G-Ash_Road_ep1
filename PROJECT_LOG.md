@@ -6856,3 +6856,13 @@ Local Windows preview 3019 gave the coach horse distinct sounds on packed dirt, 
 The synthetic knock still sounded repetitive, so preview 3020 replaced it with 96 edited hoof samples. Each strike follows a foot plant in the animation. The isolated canter preview was approved, and the packaged audio matched it. Travel speed and physics stayed the same.
 
 Both previews passed standard and low-memory launcher checks. Neither was publicly released. In-game listening, transitions between surfaces and co-op playback remain unverified. A later packaging change tells future full builds to include the hoof samples. That setting has yet to be checked in a full build.
+
+### Unreleased combat and Stone Rill changes for 3021
+
+Several road fights ended too quickly in the 3020 playtest. The next batch adjusts ten enemy profiles while preserving global archery damage, Briarwatch difficulty and the Giant Goblin Knife Chief encounter. Harpies and gargoyles can defend against frontal melee strikes but leave openings as they attack. The changes also address slow pursuit and the orc breach worker’s stiff stance.
+
+In Bran’s cottage, players can read twelve books in place without taking them. The books, five jugs and two tankards have individual physics. New pocket contents vary by person and occupation. Six household chests gain trade goods, with previously used chests excluded from restocking. Awake witnesses can challenge intruders and react to theft.
+
+To clarify what players can use in the mines, shift notices and haul levers replace misleading book props. Crew journals remain readable. Other changes clarify bard directions, distinguish Flintbank Camp from nearby Stone Rill and prevent a second musical layer from competing with the underground score.
+
+These changes are in source only. Build 3020 remains the latest playable preview. Focused compiler checks passed, all twelve titles matched the reader and inventory catalogs, and an in-memory check confirmed the chest restocking rule. Combat, shelf physics, save restoration, audio and co-op still need in-game review. The ash hound’s revised coat material remains a draft.
