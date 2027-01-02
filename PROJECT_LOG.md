@@ -6866,3 +6866,11 @@ In Bran’s cottage, players can read twelve books in place without taking them.
 To clarify what players can use in the mines, shift notices and haul levers replace misleading book props. Crew journals remain readable. Other changes clarify bard directions, distinguish Flintbank Camp from nearby Stone Rill and prevent a second musical layer from competing with the underground score.
 
 These changes are in source only. Build 3020 remains the latest playable preview. Focused compiler checks passed, all twelve titles matched the reader and inventory catalogs, and an in-memory check confirmed the chest restocking rule. Combat, shelf physics, save restoration, audio and co-op still need in-game review. The ash hound’s revised coat material remains a draft.
+
+### Stone Rill mine trails and gathering in preview 3021
+
+Local Windows preview 3021 now includes the combat, household and mine changes described above. Both Stone Rill mine entrances moved beyond the town’s protected area. A 258 m cart track leads west from Flintbank to the working iron cut. A 291 m footpath leads past the inn to the abandoned adit. Camp Iron Cut also gained a short approach. Sloping riverbanks now cover gaps at the southern and eastern water edges.
+
+The gathering grid stopped 946 m south of Stone Rill, leaving few materials near the people requesting them. The grid now covers the northern landscape. Rook’s directions point to fibrous grass by the inn path and loose stones beside the cart ruts. The routes have twelve designated sites for each resource. The game skips obstructed or submerged spots.
+
+The incremental build and both launcher checks passed. A terrain survey checked trail geometry and gathering locations. Actual pickup availability, cave return points, river crossings and the earlier gameplay changes still need in-game review. The ash hound’s replacement coat remains pending. This preview has no public release.
