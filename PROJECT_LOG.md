@@ -6874,3 +6874,17 @@ Local Windows preview 3021 now includes the combat, household and mine changes d
 The gathering grid stopped 946 m south of Stone Rill, leaving few materials near the people requesting them. The grid now covers the northern landscape. Rook’s directions point to fibrous grass by the inn path and loose stones beside the cart ruts. The routes have twelve designated sites for each resource. The game skips obstructed or submerged spots.
 
 The incremental build and both launcher checks passed. A terrain survey checked trail geometry and gathering locations. Actual pickup availability, cave return points, river crossings and the earlier gameplay changes still need in-game review. The ash hound’s replacement coat remains pending. This preview has no public release.
+
+## 2027-01-02
+
+### Enemy equipment and loot in preview 3022
+
+Eligible enemies now receive combat bonuses from worn equipment under the same rules as players. Condition, armor limits, sets, wards and jewelry affect the result. Strength and Dexterity modify the appropriate weapon attacks. Briarwatch retains its existing difficulty settings. An in-memory campaign check compared two enemies’ equipment with their loot and confirmed that reopening the bodies did not recreate items. In-game and co-op loot checks remain open.
+
+### Villager and bandit movement in previews 3023–3025
+
+Preview 3023 added six forward movement clips and lowered the apron ties to the waist on the Inn Hand, Nella the Dyer and the Stone Rill netmaker. Preview 3024 brought the new walk, jog and sprint cycles to villagers, guards and human bandits. Movement distance and body scale now determine stride timing. Independent review cleared all three aprons in controlled game footage after a sprint adjustment stopped the shirt collar from clipping. The Inn Hand’s shoulder wrap still looks dark from some angles.
+
+Preview 3025 corrected a timing error that played four weapon-arm swings per stride. It also adjusted the sleeve band and the fit beneath the shirt and trousers. A reviewer confirmed the corrected movement and clothing on a dagger fighter across a controlled 180-frame recording. Live melee, bow handling, other outfits, real-time frame pacing and multiplayer still need review.
+
+All four incremental Windows previews passed launcher checks. The latest packaged client has not had a separate playtest. The combat recording tools remain private. No public build was released.
